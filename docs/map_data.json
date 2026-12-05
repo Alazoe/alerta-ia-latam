@@ -1,18 +1,6 @@
 {
   "alerts": [
     {
-      "id": "020fef1a0697bc55916c6bcfcb4695d0",
-      "title": "Descarta Senasica afectaciones por influenza aviar en Chiapas - Gob MX",
-      "source": "Google News - México",
-      "date": "2026-09-06",
-      "country": "México",
-      "lat": 23.6345,
-      "lng": -102.5528,
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU01FMl94RlhoMVM2c2MwSW5YS203XzU4SFprUDE1RVdrYm5ZOXhGZEJDd3dDRGZJTHBvMnZNQUk1SFlqUWVMVTVISU0wN1R5OGRGUkE3RHhMd0wzM1NzUXZjQVBXNlM2Q1hqT2ZxeEJpQVBTZXN6WXhzcjd4SXFUXzdwTGg0dlduT21NdjgxLWpKbWxiclZFRWVkUktOeFVWUER1ZVhIYkU5eTNIRDU4SmdhZw?oc=5",
-      "level": "VIGILANCIA",
-      "color": "#ca8a04"
-    },
-    {
       "id": "96066d8b18628f9d33343394e68b9b7b",
       "title": "Uruguay declara emergencia sanitaria por influenza aviar en Colonia. - Todo El Campo",
       "source": "Google News - Uruguay",
@@ -261,18 +249,6 @@
       "lat": -32.5228,
       "lng": -55.7658,
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY0VzRDFNVjBlWkxPUXRKYmZNSEJ1UFNlQjhRYUVCTjQxOXExREZyVlBNZDZLSmZyNjNnY0JYdmtNQ2VCVkgwUnhWb0RxakxIWHJwT21QZHZlMXM0SnVEbjFjaWRKaUgzR0RlbEZDOXRkNlF4Nk1PLWtSWnRfOEt2bTFaVnB1ekR6Uk91SDhOS1BIZmVnMGs1WTZzUFp3czJ1MUNFXzhDS29zbm5nSzNaR0UzLWNMUU1STEthUnd5blREUE4zRnBWVGJCRHJEcjVmZEhvMjBwejdlUQ?oc=5",
-      "level": "VIGILANCIA",
-      "color": "#ca8a04"
-    },
-    {
-      "id": "5476b722d4d9ea22007c6fc19b4fe0ca",
-      "title": "Descarta Senasica afectaciones por influenza aviar en Chiapas - gob.mx",
-      "source": "Google News - México",
-      "date": "2026-09-06",
-      "country": "México",
-      "lat": 23.6345,
-      "lng": -102.5528,
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU01FMl94RlhoMVM2c2MwSW5YS203XzU4SFprUDE1RVdrYm5ZOXhGZEJDd3dDRGZJTHBvMnZNQUk1SFlqUWVMVTVISU0wN1R5OGRGUkE3RHhMd0wzM1NzUXZjQVBXNlM2Q1hqT2ZxeEJpQVBTZXN6WXhzcjd4SXFUXzdwTGg0dlduT21NdjgxLWpKbWxiclZFRWVkUktOeFVWUER1ZVhIYkU5eTNIRDU4SmdhZw?oc=5",
       "level": "VIGILANCIA",
       "color": "#ca8a04"
     },
@@ -3143,7 +3119,43 @@
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNnZiX1YzSDZqWF9UY1NHeEh2T3NYbzNkbFB1bEVFRG5DZm9ndFdmVlRrbkhXaGFEODNVOEx4WG5tZGZOTGY5LWdJbklHSzNZYk8yY3lKVWhVSDJiRkhHM3V0dnhoTE11Rkh4UU5ncVNyZWlaSC1CSzI1cGx6WUo5WDZKTHlyVk5wUHBLR0VmNF9zaC1nbEtMRDY2VXZXbHNMMkxKaTh5dGJ3dGE0WUxpcGNJaEpWTnFaSUtDQ0tNbHdTc1XSAcgBQVVfeXFMUDlrOXFyUHgtTnJkQm91b3F2VkwxV0UxM0lKZVJfTTRTU1pMVmtSOG9kekZnaDI4LXl6UEpZU3VSQms3eS1oZ01kQjdveHVmY2s5UUllb1lPc09SQzhhbXRHX3R3NnltQlpjZXByTVRnbWxCZUxtZW9yenJZSGVVeU1mallKVm1ZVXR0cXRlMTNkRlljeEpKUFM3SXl1WU96RzdMVVE4R2FDUEg4YktIOUFybHNqa3BSZ0V5NnhhUWJsQmpVMTF0cDA?oc=5",
       "level": "VIGILANCIA",
       "color": "#ca8a04"
+    },
+    {
+      "id": "5b93e1bb1423632b3bb59f56538c407e",
+      "title": "Reporta México por primera vez contagio de Influenza Aviar AH5N1 en dos mamíferos silvestres - Crónica de Xalapa",
+      "source": "Google News - México",
+      "date": "2026-12-05",
+      "country": "México",
+      "lat": 23.6345,
+      "lng": -102.5528,
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdUpxQkNyNm95bzJEcFZNZFk4QzlUb2NYWkVER0Z1aVluMjFJUlIxb3dFWHpFWGJCZ3BRdmozdm00bjd4NTBET0E5ZGpOd2Z0TFZBRE9jbnN1NzlablExaDJiTllodjR6TmZ6akZ4ZHVtMHdyTHhvVzE1WThSYTdkN05BVVRxSGI1NkM3NWx2Y3hHVmwtc0tEX3NsaEVaN091X2tWd0o5dm14c3Z1RzA2Y2UxZFBndGozdzVxY1hEdGZOZw?oc=5",
+      "level": "ALERTA",
+      "color": "#ea580c"
+    },
+    {
+      "id": "2d311bc74955d166d825520fcbc27bda",
+      "title": "México reporta por primera vez contagios de influenza aviar en dos mamíferos silvestres - XEVA",
+      "source": "Google News - México",
+      "date": "2026-12-05",
+      "country": "México",
+      "lat": 23.6345,
+      "lng": -102.5528,
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWGl5T29iNjlKaVJvd0M0S3MzVHRhbEs0REswaGN4OF9sdGhDUWVnR0JvUEZuSkVqUDFZQklxVmxEc1lTVVlJbFBPeHVWR2hwbDQwV0lfeGxVNElUb1FIMzJmcTc0VFI2M1Jmd3pZekxxTTVNa0djcGFMamR3UzBpWUlYemhZYkhjelc4a1BoRUw4aHdHSl9ZczhySmtyeFM0RHc2V0NPcVM3XzVDRWdLV0czRlZzdmdqUGdrS3RtZnc?oc=5",
+      "level": "VIGILANCIA",
+      "color": "#ca8a04"
+    },
+    {
+      "id": "6c1068a75ad9fb27011ab377a34207c9",
+      "title": "Nuevos casos de influenza aviar podrían retrasar la reapertura del Zoológico de León - El Sol de México",
+      "source": "Google News - México",
+      "date": "2026-12-05",
+      "country": "México",
+      "lat": 23.6345,
+      "lng": -102.5528,
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTmVTakhSTEh1RzE0SnhUcUFjbmlRMFVhTHpwSUJSdlJHZ011SGJETmlaQ2V3T1cyZTMzRk5pbFUteWJGaUZDcDVuNUUtU05MSGdSZ0UxMl9sYWpROE5FcktZaVMtSjRhOFJfTG8tOGx3Z0xIajRFU0w2QUpNSVdqSDdtWjVOTmlNTmw0Yk9jR3l0RDZZc1g0Tm9wcW1mWnVVQzYwX3RUQ2pSdUh0ZGU2Ri1LeUIyTENFSkVQcU8ycGVTV2JFQ2tVSkd3MmJ0TVE?oc=5",
+      "level": "VIGILANCIA",
+      "color": "#ca8a04"
     }
   ],
-  "last_updated": "2026-12-04 20:27 UTC"
+  "last_updated": "2026-12-05 06:36 UTC"
 }
