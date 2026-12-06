@@ -1,66 +1,6 @@
 {
   "alerts": [
     {
-      "id": "96066d8b18628f9d33343394e68b9b7b",
-      "title": "Uruguay declara emergencia sanitaria por influenza aviar en Colonia. - Todo El Campo",
-      "source": "Google News - Uruguay",
-      "date": "2026-09-07",
-      "country": "Uruguay",
-      "lat": -32.5228,
-      "lng": -55.7658,
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02YkNxTE80dXFrMXdtTnpEdTQ2dTllTF9kWVZ0MVRrOW9HQkNzaUU2NHJ2VElxMXp6VjJDV0dqZWIxSVdhYld3RWp2S0I3aUZpX2Fv?oc=5",
-      "level": "VIGILANCIA",
-      "color": "#ca8a04"
-    },
-    {
-      "id": "10e1de16dc69a0048b6d97b98b7f1ee1",
-      "title": "Senacsa activa alerta máxima ante caso de influenza aviar detectado en Uruguay - ultimahora.com",
-      "source": "Google News - Paraguay",
-      "date": "2026-09-07",
-      "country": "Paraguay",
-      "lat": -23.4425,
-      "lng": -58.4438,
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdC0tRTMtT1ZsUFUxM01WWVFYYm1pNERjMEpnZ0JER214eFg3ZVZnU2QzUWRESzZqNk1kdlJ1RTJxVURSQVdqZWZjUWtCM1J1M2VBZ2NxdHdEMDFQUmlMWHdYSjB5ZEhwOEYyVnprd0o1SzF3SDN4YTJfNzVvQkdsRnQtTU1JTEY2SDIyZlFoQU5FSGYxdU1zMkw4bEhhd1JwVDFpd0xEQVrSAbYBQVVfeXFMUDFULW93STAydjN2dUt6Z2dHdU1ZVnRqTndDRERObUZnUDRvSjNTWnoxZWxlLTF3dlAyT1JlQm5jdWVBbkxCY0dDMnVlNGlBOVRPUFZaREtnZVFGUXcyTFFmbHVnQnFuVFhSajlsSV9wT24wMnBMMTJ6RVBKeGthWm8yR2VUc1lUeUlDa0tEZDBST3Bac0doOHlEbDRYSXFIZmFyT0hOOEM1RU9fd0hnT21CRmFsV1E?oc=5",
-      "level": "ALERTA",
-      "color": "#ea580c"
-    },
-    {
-      "id": "e7b553b8a9f80a48011c38bd20336801",
-      "title": "Uruguay declara emergencia sanitaria tras detectar Influenza Aviar en aves de traspatio - avinews.com",
-      "source": "Google News - Uruguay",
-      "date": "2026-09-07",
-      "country": "Uruguay",
-      "lat": -32.5228,
-      "lng": -55.7658,
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUXBNa3RqV3NZX3NhRWQ1ZkpXVjNiOHlqdkhlUHZ3UVNlb0Y2MV9YOWRub2hFOXB3V0xPemJwVkt0SHY1ZG83YzE0cjljQk9peE02QU5sS3hZQS1aRmd0YTRveGhnYUNGd3VqUHJDRzN0TVBQal9xdHFtSEQwTURZUXJLVG1CbWRVZ09QUWRBRk9zZDY5dUljU1dFQXNwTW1wQmh0SDZHSHpqNHZ2?oc=5",
-      "level": "VIGILANCIA",
-      "color": "#ca8a04"
-    },
-    {
-      "id": "9f3870535c9f290a2a60ed3c837e9832",
-      "title": "Senacsa activa alerta máxima ante caso de influenza aviar detectado en Uruguay - ultimahora.com",
-      "source": "Google News - Paraguay",
-      "date": "2026-09-07",
-      "country": "Paraguay",
-      "lat": -23.4425,
-      "lng": -58.4438,
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMVQtb3dJMDJ2M3Z1S3pnZ0d1TVlWdGpOd0NERE5tRmdQNG9KM1NaejFlbGUtMXd2UDJPUmVCbmN1ZUFuTEJjR0MydWU0aUE5VE9QVlpES2dlUUZRdzJMUWZsdWdCcW5UWFJqOWxJX3BPbjAycEwxMnpFUEp4a2FabzJHZVRzWVR5SUNrS0RkMFJPcFpzR2g4eURsNFhJcUhmYXJPSE44QzVFT193SGdPbUJGYWxXUdIBtgFBVV95cUxQMVQtb3dJMDJ2M3Z1S3pnZ0d1TVlWdGpOd0NERE5tRmdQNG9KM1NaejFlbGUtMXd2UDJPUmVCbmN1ZUFuTEJjR0MydWU0aUE5VE9QVlpES2dlUUZRdzJMUWZsdWdCcW5UWFJqOWxJX3BPbjAycEwxMnpFUEp4a2FabzJHZVRzWVR5SUNrS0RkMFJPcFpzR2g4eURsNFhJcUhmYXJPSE44QzVFT193SGdPbUJGYWxXUQ?oc=5",
-      "level": "ALERTA",
-      "color": "#ea580c"
-    },
-    {
-      "id": "fbe3b7aeaaaafb9859bcb49f2d0d15ff",
-      "title": "Uruguay declara emergencia sanitaria nacional por Influenza Aviar H5: medidas y alcance - El Debate - Uruguay",
-      "source": "Google News - Uruguay",
-      "date": "2026-09-07",
-      "country": "Uruguay",
-      "lat": -32.5228,
-      "lng": -55.7658,
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY0VzRDFNVjBlWkxPUXRKYmZNSEJ1UFNlQjhRYUVCTjQxOXExREZyVlBNZDZLSmZyNjNnY0JYdmtNQ2VCVkgwUnhWb0RxakxIWHJwT21QZHZlMXM0SnVEbjFjaWRKaUgzR0RlbEZDOXRkNlF4Nk1PLWtSWnRfOEt2bTFaVnB1ekR6Uk91SDhOS1BIZmVnMGs1WTZzUFp3czJ1MUNFXzhDS29zbm5nSzNaR0UzLWNMUU1STEthUnd5blREUE4zRnBWVGJCRHJEcjVmZEhvMjBwejdlUQ?oc=5",
-      "level": "VIGILANCIA",
-      "color": "#ca8a04"
-    },
-    {
       "id": "0ef54ce59bc6db83a3268e6aec3bcccb",
       "title": "Senacsa refuerza la vigilancia sanitaria tras la alerta por influenza aviar en Uruguay - abc.com.py",
       "source": "Google News - Uruguay",
@@ -241,18 +181,6 @@
       "color": "#dc2626"
     },
     {
-      "id": "9f9ab0fbeaabd4c151f90289fc092dbc",
-      "title": "Uruguay declara emergencia sanitaria nacional por Influenza Aviar H5: medidas y alcance - debate.com.uy",
-      "source": "Google News - Uruguay",
-      "date": "2026-09-07",
-      "country": "Uruguay",
-      "lat": -32.5228,
-      "lng": -55.7658,
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY0VzRDFNVjBlWkxPUXRKYmZNSEJ1UFNlQjhRYUVCTjQxOXExREZyVlBNZDZLSmZyNjNnY0JYdmtNQ2VCVkgwUnhWb0RxakxIWHJwT21QZHZlMXM0SnVEbjFjaWRKaUgzR0RlbEZDOXRkNlF4Nk1PLWtSWnRfOEt2bTFaVnB1ekR6Uk91SDhOS1BIZmVnMGs1WTZzUFp3czJ1MUNFXzhDS29zbm5nSzNaR0UzLWNMUU1STEthUnd5blREUE4zRnBWVGJCRHJEcjVmZEhvMjBwejdlUQ?oc=5",
-      "level": "VIGILANCIA",
-      "color": "#ca8a04"
-    },
-    {
       "id": "9ed5a832052d653ca02efee324498379",
       "title": "Detectan foco de influenza aviar en el sur de Chile - cronicadigital.cl",
       "source": "Google News - Chile",
@@ -275,18 +203,6 @@
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc29sbDBsMzY1MWFPUEFkY1E1a0xhZDlpRXA4WktoaGR1Q2poRHZlYWhGYWNWTHZOWTItelRzUzFNekpEYkhvMWtzSDVCWDFSRDlsUGVHNW50U0V6UDFkMVlOYW5OSHpPOUpIellkX1NYenA3YUdJTm9yVk43dHZkcTlzNmM?oc=5",
       "level": "ALERTA",
       "color": "#ea580c"
-    },
-    {
-      "id": "d4b9c9f263e4f431d9fd1274ad152def",
-      "title": "SAG informa caso positivo de influenza aviar en aves de traspatio en Corral - SAG GOB",
-      "source": "Google News - Chile",
-      "date": "2026-09-07",
-      "country": "Chile",
-      "lat": -35.6751,
-      "lng": -71.543,
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcF9hU0hrZGZaVGNhVWRUNHFyUTFTWjlEc25Kb1ZPN21CbmhjbF9CY0ZhR1NFWTI3R1NQcUVvUk1FRmpFeFk5cVk3X29kaVR6SXdqUnZGOHR0NWdwTW4xM00wZzZLd09lX0thNmJXWFdjMzgzRG1uMGJSSFA5TjVsRFhGZjNleWVGY2NWZ3BobnlwM1BHZk5hZDZ1UkNhZnhkQ0xXa1VKU3g3QQ?oc=5",
-      "level": "EMERGENCIA",
-      "color": "#dc2626"
     },
     {
       "id": "55db7e4f491882e3c5a36facfb0ec4e7",
@@ -333,18 +249,6 @@
       "lat": -38.4161,
       "lng": -63.6167,
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ2xhczVOZTZsY29RZkZlNkxjWnFMV0stUEtsOXBEYlVrQS1tQ3duM0s1SUJEc2l0ck1GV0QwMzhla0JSMXI0cGJSVmxaVzRVQkFfRVZ6M3hENzE0TGVQUDhDU2l4VzFoNXZ5OFdRSTVfSHA1QWJ1WkFLQndlNVRaNXRiajNrYnZKMzU2cmFsY2VQbHFpYXJuYUZpS05mMTZlZG01aEZnWGdkZC16Q2hHek0xUQ?oc=5",
-      "level": "EMERGENCIA",
-      "color": "#dc2626"
-    },
-    {
-      "id": "d6ba411f6c30b9600c0756b1ee787858",
-      "title": "SAG informa caso positivo de influenza aviar en aves de traspatio en Corral - sag.gob.cl",
-      "source": "Google News - Chile",
-      "date": "2026-09-07",
-      "country": "Chile",
-      "lat": -35.6751,
-      "lng": -71.543,
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcF9hU0hrZGZaVGNhVWRUNHFyUTFTWjlEc25Kb1ZPN21CbmhjbF9CY0ZhR1NFWTI3R1NQcUVvUk1FRmpFeFk5cVk3X29kaVR6SXdqUnZGOHR0NWdwTW4xM00wZzZLd09lX0thNmJXWFdjMzgzRG1uMGJSSFA5TjVsRFhGZjNleWVGY2NWZ3BobnlwM1BHZk5hZDZ1UkNhZnhkQ0xXa1VKU3g3QQ?oc=5",
       "level": "EMERGENCIA",
       "color": "#dc2626"
     },
@@ -407,18 +311,6 @@
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdVNvbmFQTzVUbUVJVHNhSHJGZVJfaVRtZ1B6VDI3UUNfYXg1czBDSTZvYUZPTkJFUnA0UkVWTlVuOTNWbmxhd2RlTVBZVEhhdVpLVDQxX0MzRHYtdWdZR1Y4OS1oeGE1b1d5bnYtRGRTZFdHRzBsdTNCS3Rwa0lTQ2F2em5zNVdlQUZBZXFyUWt6NUhKeHRlQzV5QVlkb3c4bWJiZl9aMTZRelNn0gGoAUFVX3lxTE1Nc3AxTnlSbnh1cHNCSVVobFBrTnJGUjdvdnJtX2ZCV3NUT3o1YVkwRzZVbExfTXdXcnByMlpPY1hKcDVsOWFGV2xTMG1QZDh3TFZrWFZJbXg5akxIaUczN2pQS3AwWWt1ZnFPNUNObGpBUEVSWC1OVW44THdrVl9pSXVwenI0Nk83V3pvMzRLZkhrSTV0dEpHLWlhQVpoa3NPSktDT3piSg?oc=5",
       "level": "VIGILANCIA",
       "color": "#ca8a04"
-    },
-    {
-      "id": "8751077c0f56146704ff3dfb604d3045",
-      "title": "SAG informa caso positivo de influenza aviar en aves de traspatio en Corral - Home | SAG",
-      "source": "Google News - Chile",
-      "date": "2026-09-07",
-      "country": "Chile",
-      "lat": -35.6751,
-      "lng": -71.543,
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcF9hU0hrZGZaVGNhVWRUNHFyUTFTWjlEc25Kb1ZPN21CbmhjbF9CY0ZhR1NFWTI3R1NQcUVvUk1FRmpFeFk5cVk3X29kaVR6SXdqUnZGOHR0NWdwTW4xM00wZzZLd09lX0thNmJXWFdjMzgzRG1uMGJSSFA5TjVsRFhGZjNleWVGY2NWZ3BobnlwM1BHZk5hZDZ1UkNhZnhkQ0xXa1VKU3g3QQ?oc=5",
-      "level": "EMERGENCIA",
-      "color": "#dc2626"
     },
     {
       "id": "cd4325f1a0bb3edbac957e34a3d4972e",
@@ -889,18 +781,6 @@
       "color": "#ca8a04"
     },
     {
-      "id": "0f38b5408b8c1db42f54c2ccedefb55c",
-      "title": "SAG informa caso positivo de influenza aviar en aves de traspatio en Corral - Sag.cl",
-      "source": "Google News - Chile",
-      "date": "2026-09-07",
-      "country": "Chile",
-      "lat": -35.6751,
-      "lng": -71.543,
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcF9hU0hrZGZaVGNhVWRUNHFyUTFTWjlEc25Kb1ZPN21CbmhjbF9CY0ZhR1NFWTI3R1NQcUVvUk1FRmpFeFk5cVk3X29kaVR6SXdqUnZGOHR0NWdwTW4xM00wZzZLd09lX0thNmJXWFdjMzgzRG1uMGJSSFA5TjVsRFhGZjNleWVGY2NWZ3BobnlwM1BHZk5hZDZ1UkNhZnhkQ0xXa1VKU3g3QQ?oc=5",
-      "level": "EMERGENCIA",
-      "color": "#dc2626"
-    },
-    {
       "id": "d281cc3499d2409294882d432000fc4e",
       "title": "Estrategias de vacunación y control de la influenza aviar en Chile: Bioseguridad auditable y vigilancia activa - La Tribuna",
       "source": "Google News - Chile",
@@ -923,18 +803,6 @@
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU2N6SXlnT1k2bm9hQUVCbEpabDAwOWU2WG1RZVc2c2R3MWFFUldrSGtSQ01xTEo1N0N5UTVjYU1QWkoyT200Z0xoWlBuanNNNTJKLUV5c3pZZ3VsckdjU3N1a05DZnE3WWh3SFBSYXJOcVhsRjh1cDJwUjhMRkZMX1BibUFPMGpqVTd0U0tXQWdCemQ2cmxiSGxOcGQzUjlHS003Ukl2OU13UVotSERHUmpwRG1pZHBuczRpemZQb09xYzdT?oc=5",
       "level": "VIGILANCIA",
       "color": "#ca8a04"
-    },
-    {
-      "id": "43b12c11335082fbf4e23d6c039d4845",
-      "title": "Senacsa activa alerta máxima ante caso de influenza aviar detectado en Uruguay - www.ultimahora.com",
-      "source": "Google News - Paraguay",
-      "date": "2026-09-07",
-      "country": "Paraguay",
-      "lat": -23.4425,
-      "lng": -58.4438,
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdC0tRTMtT1ZsUFUxM01WWVFYYm1pNERjMEpnZ0JER214eFg3ZVZnU2QzUWRESzZqNk1kdlJ1RTJxVURSQVdqZWZjUWtCM1J1M2VBZ2NxdHdEMDFQUmlMWHdYSjB5ZEhwOEYyVnprd0o1SzF3SDN4YTJfNzVvQkdsRnQtTU1JTEY2SDIyZlFoQU5FSGYxdU1zMkw4bEhhd1JwVDFpd0xEQVo?oc=5",
-      "level": "ALERTA",
-      "color": "#ea580c"
     },
     {
       "id": "1e525796027f73b5522211eb7ac6ba40",
@@ -1069,18 +937,6 @@
       "color": "#ca8a04"
     },
     {
-      "id": "3fe62536e0b2d4127571068462ea4cd4",
-      "title": "Senacsa activa alerta máxima ante caso de influenza aviar detectado en Uruguay - Última Hora",
-      "source": "Google News - Paraguay",
-      "date": "2026-09-07",
-      "country": "Paraguay",
-      "lat": -23.4425,
-      "lng": -58.4438,
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdC0tRTMtT1ZsUFUxM01WWVFYYm1pNERjMEpnZ0JER214eFg3ZVZnU2QzUWRESzZqNk1kdlJ1RTJxVURSQVdqZWZjUWtCM1J1M2VBZ2NxdHdEMDFQUmlMWHdYSjB5ZEhwOEYyVnprd0o1SzF3SDN4YTJfNzVvQkdsRnQtTU1JTEY2SDIyZlFoQU5FSGYxdU1zMkw4bEhhd1JwVDFpd0xEQVrSAbYBQVVfeXFMUDFULW93STAydjN2dUt6Z2dHdU1ZVnRqTndDRERObUZnUDRvSjNTWnoxZWxlLTF3dlAyT1JlQm5jdWVBbkxCY0dDMnVlNGlBOVRPUFZaREtnZVFGUXcyTFFmbHVnQnFuVFhSajlsSV9wT24wMnBMMTJ6RVBKeGthWm8yR2VUc1lUeUlDa0tEZDBST3Bac0doOHlEbDRYSXFIZmFyT0hOOEM1RU9fd0hnT21CRmFsV1E?oc=5",
-      "level": "ALERTA",
-      "color": "#ea580c"
-    },
-    {
       "id": "2d50406740b1e976b66bc3d16808f6fc",
       "title": "SAG ELEVA VIGILANCIA NACIONAL ANTE ALERTA POR INFLUENZA AVIAR DETECTADA EN PERÚ TRAS IMPACTO DEL FENÓMENO DE EL NIÑO - Vilas Radio",
       "source": "Google News - Chile",
@@ -1141,18 +997,6 @@
       "color": "#ca8a04"
     },
     {
-      "id": "4d1c5bbee15025397091d244c266e679",
-      "title": "Uruguay declara emergencia sanitaria tras detectar Influenza Aviar en aves de traspatio - AviNews",
-      "source": "Google News - Uruguay",
-      "date": "2026-09-07",
-      "country": "Uruguay",
-      "lat": -32.5228,
-      "lng": -55.7658,
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUXBNa3RqV3NZX3NhRWQ1ZkpXVjNiOHlqdkhlUHZ3UVNlb0Y2MV9YOWRub2hFOXB3V0xPemJwVkt0SHY1ZG83YzE0cjljQk9peE02QU5sS3hZQS1aRmd0YTRveGhnYUNGd3VqUHJDRzN0TVBQal9xdHFtSEQwTURZUXJLVG1CbWRVZ09QUWRBRk9zZDY5dUljU1dFQXNwTW1wQmh0SDZHSHpqNHZ2?oc=5",
-      "level": "VIGILANCIA",
-      "color": "#ca8a04"
-    },
-    {
       "id": "e2452b014e8e6366757a70eadc73e39a",
       "title": "Municipalidad activa protocolos tras confirmación de influenza aviar en un tiuque en San Antonio - I. Municipalidad de San Antonio",
       "source": "Google News - Chile",
@@ -1201,30 +1045,6 @@
       "color": "#ca8a04"
     },
     {
-      "id": "c820bdd7f20468110f5bf215a3b1a1d6",
-      "title": "Uruguay declara emergencia sanitaria por influenza aviar en Colonia. - Todo El Campo Uy",
-      "source": "Google News - Uruguay",
-      "date": "2026-09-07",
-      "country": "Uruguay",
-      "lat": -32.5228,
-      "lng": -55.7658,
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02YkNxTE80dXFrMXdtTnpEdTQ2dTllTF9kWVZ0MVRrOW9HQkNzaUU2NHJ2VElxMXp6VjJDV0dqZWIxSVdhYld3RWp2S0I3aUZpX2Fv?oc=5",
-      "level": "VIGILANCIA",
-      "color": "#ca8a04"
-    },
-    {
-      "id": "9349ed09098225060bf56bb171d32f0a",
-      "title": "Influenza aviar en Colonia: MGAP relevó 34 establecimientos y mantiene la vigilancia en la zona - GUB.UY",
-      "source": "Google News - Uruguay",
-      "date": "2026-09-07",
-      "country": "Uruguay",
-      "lat": -32.5228,
-      "lng": -55.7658,
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZkl0cXBBREZ6YUVpRkVyRVYwRnJ3dGI2eFJfbGhEQl9UN0NZSHZYaUk0dS1IRl9lQTU4MHZ2UERIUzhId29oREFKQjM4SEdtREZjelBKSnNsdFloMDRhRFhhX3Q3QmNkSUVQcHVyWlVxRDRORTROdzNhZW1kZ3hvOTlWRVJvTjNWYXNIWGpWa1RnRUdtMERxaWVGdXpFOExZem9KSkZkZDlFX2N0UzNiUkNrQjE1UHZFNjdzTlh3eHNKRkhGREpSZjhPaE9TMEVVNDhReWpDOGZDVnNWTE9HRU5CZ2hsblJpSTNJ?oc=5",
-      "level": "VIGILANCIA",
-      "color": "#ca8a04"
-    },
-    {
       "id": "f8560d8d24ebe6ecaa059f1d91c67c0a",
       "title": "Honduras recupera su estatus de país libre de Influenza Aviar y reabre mercados - aviNews",
       "source": "Google News - Honduras",
@@ -1245,18 +1065,6 @@
       "lat": -35.6751,
       "lng": -71.543,
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSk9GVUJ6RWFaUW81aDAxVWtqWHpDYWVzbDBaSVJSLUxWaHhFWHRidG42S2xHNnRPc1BzcWVlcHg1SlhGZVBUNk9KdmZQNVdCRF9XV0R3YW9PUmpSdkp2OWxZa2VpT0gyZGRvWXpHMS03YzZWc3hscEp1R19MVFAtS1NzVDI?oc=5",
-      "level": "VIGILANCIA",
-      "color": "#ca8a04"
-    },
-    {
-      "id": "56fde5db421c2d972eb63778d8711095",
-      "title": "Uruguay declara emergencia sanitaria tras detectar Influenza Aviar en aves de traspatio - aviNews",
-      "source": "Google News - Uruguay",
-      "date": "2026-09-07",
-      "country": "Uruguay",
-      "lat": -32.5228,
-      "lng": -55.7658,
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUXBNa3RqV3NZX3NhRWQ1ZkpXVjNiOHlqdkhlUHZ3UVNlb0Y2MV9YOWRub2hFOXB3V0xPemJwVkt0SHY1ZG83YzE0cjljQk9peE02QU5sS3hZQS1aRmd0YTRveGhnYUNGd3VqUHJDRzN0TVBQal9xdHFtSEQwTURZUXJLVG1CbWRVZ09QUWRBRk9zZDY5dUljU1dFQXNwTW1wQmh0SDZHSHpqNHZ2?oc=5",
       "level": "VIGILANCIA",
       "color": "#ca8a04"
     },
@@ -2099,18 +1907,6 @@
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMUpwMmhUc2F3SVBPcERwZHc5eU95SWx6Ry1TMFdNVlRZeXYteDdoWjdNLUh3RV9pdWQ2T2lrMXQ4NW9LVmdFb1ZiNy1TV1BydkdXbXd0SmFPSWVWekdTSHpnOTdzVzkxTXFDZDl5Zy1vVWxlX0FJNzREZzZFY3BmbGQtamQwUXE4VHVHMjE1U0xtSm9LTC12SW4zZHN6WUF5M05Vbw?oc=5",
       "level": "ALERTA",
       "color": "#ea580c"
-    },
-    {
-      "id": "1a02987f0966c02cd74b967cadbcc881",
-      "title": "Uruguay declara emergencia sanitaria nacional por Influenza Aviar H5: medidas y alcance - Debate Uruguay",
-      "source": "Google News - Uruguay",
-      "date": "2026-09-07",
-      "country": "Uruguay",
-      "lat": -32.5228,
-      "lng": -55.7658,
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY0VzRDFNVjBlWkxPUXRKYmZNSEJ1UFNlQjhRYUVCTjQxOXExREZyVlBNZDZLSmZyNjNnY0JYdmtNQ2VCVkgwUnhWb0RxakxIWHJwT21QZHZlMXM0SnVEbjFjaWRKaUgzR0RlbEZDOXRkNlF4Nk1PLWtSWnRfOEt2bTFaVnB1ekR6Uk91SDhOS1BIZmVnMGs1WTZzUFp3czJ1MUNFXzhDS29zbm5nSzNaR0UzLWNMUU1STEthUnd5blREUE4zRnBWVGJCRHJEcjVmZEhvMjBwejdlUQ?oc=5",
-      "level": "VIGILANCIA",
-      "color": "#ca8a04"
     },
     {
       "id": "7a496ea9c13d82287ea337b78d9e492b",
@@ -3155,7 +2951,19 @@
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTmVTakhSTEh1RzE0SnhUcUFjbmlRMFVhTHpwSUJSdlJHZ011SGJETmlaQ2V3T1cyZTMzRk5pbFUteWJGaUZDcDVuNUUtU05MSGdSZ0UxMl9sYWpROE5FcktZaVMtSjRhOFJfTG8tOGx3Z0xIajRFU0w2QUpNSVdqSDdtWjVOTmlNTmw0Yk9jR3l0RDZZc1g0Tm9wcW1mWnVVQzYwX3RUQ2pSdUh0ZGU2Ri1LeUIyTENFSkVQcU8ycGVTV2JFQ2tVSkd3MmJ0TVE?oc=5",
       "level": "VIGILANCIA",
       "color": "#ca8a04"
+    },
+    {
+      "id": "dd9749a7762e91bc1894460578f5798a",
+      "title": "Detectaron influenza aviar en gallinas de Esteban Echeverría: Argentina mantiene su estatus sanitario - Ruralnet",
+      "source": "Google News - Argentina",
+      "date": "2026-12-03",
+      "country": "Argentina",
+      "lat": -38.4161,
+      "lng": -63.6167,
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5halJ1NTJfRmUyN180MlZjSEs5NHRLVjIxXzJLeEdhVHpucDNhaXpqWXRPdjBlNEFLbi1pUlUyM0RkaTFVYnFVcEdlcTZLZmJ6Qm41ZnE1TVNQVEVBcmswR1JERE5KNW95amZRM3VVLVVwZw?oc=5",
+      "level": "VIGILANCIA",
+      "color": "#ca8a04"
     }
   ],
-  "last_updated": "2026-12-05 16:52 UTC"
+  "last_updated": "2026-12-06 01:31 UTC"
 }
