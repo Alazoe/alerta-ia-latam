@@ -2963,7 +2963,19 @@
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5halJ1NTJfRmUyN180MlZjSEs5NHRLVjIxXzJLeEdhVHpucDNhaXpqWXRPdjBlNEFLbi1pUlUyM0RkaTFVYnFVcEdlcTZLZmJ6Qm41ZnE1TVNQVEVBcmswR1JERE5KNW95amZRM3VVLVVwZw?oc=5",
       "level": "VIGILANCIA",
       "color": "#ca8a04"
+    },
+    {
+      "id": "b61d0363b154cf069a4ef7304aeb5913",
+      "title": "México Detecta por Primera Vez Caso de Influenza Aviar H5N1 en Mamíferos Silvestres - Diario CAMBIO22",
+      "source": "Google News - México",
+      "date": "2026-12-05",
+      "country": "México",
+      "lat": 23.6345,
+      "lng": -102.5528,
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbHhCZGVSQVpoNGt6YkFZZTZyY2JoSkViSTdjTnU4b0NRYk1TbHRzaUFjcklZZVcxQXVQZFVVa0dORVBDQ082Rnh3QzNrekVYR3NMNWtCdDRIdFktVHdmUWsxNjFEc3VkbUQxNExZMWhpSXVjX2k0MXNYVVl2VjBKX3pvLTl5ZWNITkZULU1RRGRqWlFQeWVmbVp4SGdwZno4RXBsRzRqbEdKemNQSU9R?oc=5",
+      "level": "ALERTA",
+      "color": "#ea580c"
     }
   ],
-  "last_updated": "2026-12-06 12:58 UTC"
+  "last_updated": "2026-12-06 22:40 UTC"
 }
