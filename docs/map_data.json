@@ -1,90 +1,6 @@
 {
   "alerts": [
     {
-      "id": "0ef54ce59bc6db83a3268e6aec3bcccb",
-      "title": "Senacsa refuerza la vigilancia sanitaria tras la alerta por influenza aviar en Uruguay - abc.com.py",
-      "source": "Google News - Uruguay",
-      "date": "2026-09-08",
-      "country": "Uruguay",
-      "lat": -32.5228,
-      "lng": -55.7658,
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbGN0Rk1YZzNUQXBzbll0QUF6S29hTlAwU2ZJTmtDT2VhWDN3ZURVMHZ1TnRDdFc2XzJtSmNhTUNzdGgzM2J0YTNIYjl4ZjFwOUxyVFpDM3RMR0VFQ01ScThBQllUSXlNUVJQRTA0eDJDTUdfRjdOVEJKdkw0MHFDWEJzamg0SzY4amV0TFUxU0s4V2ZaQ194TDBaYnowcjMwNmhnUF85N1J4WXZCQ0l4Z18yYkpYSmN0NDJhbjVoU21CYW1EcUZBNFJwcmplV3RjLXg5d2ZjY2RkZUlZMTlILdIB4AFBVV95cUxNbGN0Rk1YZzNUQXBzbll0QUF6S29hTlAwU2ZJTmtDT2VhWDN3ZURVMHZ1TnRDdFc2XzJtSmNhTUNzdGgzM2J0YTNIYjl4ZjFwOUxyVFpDM3RMR0VFQ01ScThBQllUSXlNUVJQRTA0eDJDTUdfRjdOVEJKdkw0MHFDWEJzamg0SzY4amV0TFUxU0s4V2ZaQ194TDBaYnowcjMwNmhnUF85N1J4WXZCQ0l4Z18yYkpYSmN0NDJhbjVoU21CYW1EcUZBNFJwcmplV3RjLXg5d2ZjY2RkZUlZMTlILQ?oc=5",
-      "level": "VIGILANCIA",
-      "color": "#ca8a04"
-    },
-    {
-      "id": "5f9a85b6e25c5d9c292a1cdb8f6b93b5",
-      "title": "Detectan casos de influenza aviar en Los Ríos: SAG activa cuarentena sanitaria en Corral - ADN Radio",
-      "source": "Google News - Chile",
-      "date": "2026-09-08",
-      "country": "Chile",
-      "lat": -35.6751,
-      "lng": -71.543,
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeGF5R0M4eU8zNjlIR1JFSmZCVUZMU1JuRjRrZVE1VVd1QmJxMnZCdVR3aFRBWFFza28wRzBiZTU4MkxYUUxmWV9FRnJ1UjdzbGxGQ3Y1TW4xanUzc1Vwdk9kczEtazdwRkVKQjI2RkEzR3F1bURwLTM3bW52NGQxYVpaNUl1cVBPUXVjQjJpcEhqNTVsWEFlcWFqMXZVVUVKenBsMkFhdTFiajNRQ1hQczc5NnBkM0liOGdMejNKdlVoLVNqOXlaOEM3bHZfQVhYRXFndtIB1AFBVV95cUxNeGF5R0M4eU8zNjlIR1JFSmZCVUZMU1JuRjRrZVE1VVd1QmJxMnZCdVR3aFRBWFFza28wRzBiZTU4MkxYUUxmWV9FRnJ1UjdzbGxGQ3Y1TW4xanUzc1Vwdk9kczEtazdwRkVKQjI2RkEzR3F1bURwLTM3bW52NGQxYVpaNUl1cVBPUXVjQjJpcEhqNTVsWEFlcWFqMXZVVUVKenBsMkFhdTFiajNRQ1hQczc5NnBkM0liOGdMejNKdlVoLVNqOXlaOEM3bHZfQVhYRXFndg?oc=5",
-      "level": "EMERGENCIA",
-      "color": "#dc2626"
-    },
-    {
-      "id": "43106840849508659a6391e9b7969290",
-      "title": "Detectan foco de influenza aviar en el sur de Chile - Prensa Latina",
-      "source": "Google News - Chile",
-      "date": "2026-09-08",
-      "country": "Chile",
-      "lat": -35.6751,
-      "lng": -71.543,
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV0dPMnFpZUtyRGRCc2FJN004dGFHWl9PVjFRSXRXRjBONnJqbHNaMHhKXzZBMkZFWGMyRGtjVmJ4SURxVk80NVViWVFYTmh5aTNTMlBSNXpzQVV1akF4Ri1vcmVJTWhwd1g2YjJOMU1nd01lWXRXaGNidFFCekppUTRGaWJxYVZ0YnpLRVhvVFpLQ29Ddmdn?oc=5",
-      "level": "ALERTA",
-      "color": "#ea580c"
-    },
-    {
-      "id": "3aa53e60bc5662841593ff3292d62f35",
-      "title": "“Nos deja tranquilo la detección temprana” de casos de influenza aviar, indicó productor - mediospublicos.uy",
-      "source": "Google News - Uruguay",
-      "date": "2026-09-08",
-      "country": "Uruguay",
-      "lat": -32.5228,
-      "lng": -55.7658,
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNel8zVWpSSC1NUzd3Y0tnQWRPVVNLYloxYkRleWlzWUdtLVFRUGNwOGN0YUNyX09ieW9aN3E3bFdLVzVkT18wdmhCRG5oekVqQ0ZLWTdCYUVHXy15Zmp5WDgxa09HY2RxbDFTc1A2Ti0wVzRIbEpQZEZMdXRUMUg1TnlPNzZjSG1FMFhIWm5LUGdEQTBnTFRydG9NM2R1dG03Rm1DMzdQaW5xRjB3OEFvTGhR?oc=5",
-      "level": "VIGILANCIA",
-      "color": "#ca8a04"
-    },
-    {
-      "id": "6b5721df851b58d25f7643651deb8605",
-      "title": "Foco de influenza aviar contenido en Colonia: fueron sacrificadas todas las aves del predio - El Observador",
-      "source": "Google News - Uruguay",
-      "date": "2026-09-08",
-      "country": "Uruguay",
-      "lat": -32.5228,
-      "lng": -55.7658,
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQS0yZDQyYVZuZ3hwTElZTjVHMVpXTDNDTnYwb0dZNTVJZTNJQjliVnh1RHdueTM0UnpNdDVRbW5DLVNUOGxhbHdWTG1JVGlfb1FvVkQwTGctd3dVWGNJMGV6MW03MUlqUG9idDJfWm1Lc3Z1NFJJRkpIVkgtR242YWxPMEgxLWdidHZBaXA5bENTUjZWSGJtZk94bHhQZkU1dTJ5WHlNaUlmaFUwVm5wQ3NRY09Lc0xaeUdfWEVuQVJPaHBlVktuZlhoaUpMeFnSAc8BQVVfeXFMUEEtMmQ0MmFWbmd4cExJWU41RzFaV0wzQ052MG9HWTU1SWUzSUI5YlZ4dUR3bnkzNFJ6TXQ1UW1uQy1TVDhsYWx3VkxtSVRpX29Rb1ZEMExnLXd3VVhjSTBlejFtNzFJalBvYnQyX1ptS3N2dTRSSUZKSFZILUduNmFsTzBIMS1nYnR2QWlwOWxDU1I2VkhibWZPeGx4UGZFNXUyeVh5TWlJZmhVMFZucENzUWNPS3NMWnlHX1hFbkFST2hwZVZLbmZYaGlKTHhZ?oc=5",
-      "level": "ALERTA",
-      "color": "#ea580c"
-    },
-    {
-      "id": "8f740905ff4a5312bdb87a267b225396",
-      "title": "Senacsa refuerza la vigilancia sanitaria tras la alerta por influenza aviar en Uruguay - abc.com.py",
-      "source": "Google News - Uruguay",
-      "date": "2026-09-08",
-      "country": "Uruguay",
-      "lat": -32.5228,
-      "lng": -55.7658,
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTWlzb2w5alo4UndXSEQ3VGxlWnNHUDlBNEpqZ1VzQVZQZzh4NFRRSHNrc0hyS3pCOHBYTmQ2OHFpcmVhY3dsakZjVUgzWVZpNEJmbFh3N3g0U3pLdkszOVFSS2FqS2piMWFabWVhbTU2WkhZMXRvbHdDM2liQmp3bWp0a2paa0pwZVBNWV9sRjVpaTJudVBVTlZxTHhZSmw5OVlyRnM3SndBTUxOUEIwS2VmMXlPVUJRU05nZ0d6MndPY0hhXzg4ZjFhOFnSAeABQVVfeXFMTWxjdEZNWGczVEFwc25ZdEFBektvYU5QMFNmSU5rQ09lYVgzd2VEVTB2dU50Q3RXNl8ybUpjYU1Dc3RoMzNidGEzSGI5eGYxcDlMclRaQzN0TEdFRUNNUnE4QUJZVEl5TVFSUEUwNHgyQ01HX0Y3TlRCSnZMNDBxQ1hCc2poNEs2OGpldExVMVNLOFdmWkNfeEwwWmJ6MHIzMDZoZ1BfOTdSeFl2QkNJeGdfMmJKWEpjdDQyYW41aFNtQmFtRHFGQTRScHJqZVd0Yy14OXdmY2NkZGVJWTE5SC0?oc=5",
-      "level": "VIGILANCIA",
-      "color": "#ca8a04"
-    },
-    {
-      "id": "cfeefa89e5b22a0e80d27c1eaad702bc",
-      "title": "“Nos deja tranquilo la detección temprana” de casos de influenza aviar, indicó productor - Medios Públicos",
-      "source": "Google News - Uruguay",
-      "date": "2026-09-08",
-      "country": "Uruguay",
-      "lat": -32.5228,
-      "lng": -55.7658,
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNel8zVWpSSC1NUzd3Y0tnQWRPVVNLYloxYkRleWlzWUdtLVFRUGNwOGN0YUNyX09ieW9aN3E3bFdLVzVkT18wdmhCRG5oekVqQ0ZLWTdCYUVHXy15Zmp5WDgxa09HY2RxbDFTc1A2Ti0wVzRIbEpQZEZMdXRUMUg1TnlPNzZjSG1FMFhIWm5LUGdEQTBnTFRydG9NM2R1dG03Rm1DMzdQaW5xRjB3OEFvTGhR?oc=5",
-      "level": "VIGILANCIA",
-      "color": "#ca8a04"
-    },
-    {
       "id": "e9c1c7054e4b696e6d9d1d4346105164",
       "title": "SENACSA declara alerta máxima tras detectarse un caso de influenza aviar en Uruguay - elnacional.com.py",
       "source": "Google News - Paraguay",
@@ -109,18 +25,6 @@
       "color": "#ca8a04"
     },
     {
-      "id": "2e4fa8ba0fdebc787c9ad4bcf05b2f72",
-      "title": "Detectan casos de influenza aviar en Los Ríos: SAG activa cuarentena sanitaria en Corral - adnradio.cl",
-      "source": "Google News - Chile",
-      "date": "2026-09-08",
-      "country": "Chile",
-      "lat": -35.6751,
-      "lng": -71.543,
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYlBUdGp6bkFHaTEtYnJ1blZLVDRjaUFTN0JyM2lwOWxhLThaTGY5MFZuN1Zqb2RTdENCRl9EUC1rajVJTzlnV1VrUm5tSUxTYWFFOHNXN1pNN0hVd2JCMWFQM3EzVUxQRFcxeElCRFpBYWhFdTRtU0lDTDBJNUhDUzVaSm9PVkpCdGpSbnpTN0JWWUJpZjR0bTV2VXhHOHNtaEx3RmhrVnk3TTUxTEUzUkFvbDVHckc4Y3pyUy1NTkPSAdQBQVVfeXFMTXhheUdDOHlPMzY5SEdSRUpmQlVGTFNSbkY0a2VRNVVXdUJicTJ2QnVUd2hUQVhRc2tvMEcwYmU1ODJMWFFMZllfRUZydVI3c2xsRkN2NU1uMWp1M3NVcHZPZHMxLWs3cEZFSkIyNkZBM0dxdW1EcC0zN21udjRkMWFaWjVJdXFQT1F1Y0IyaXBIajU1bFhBZXFhajF2VVVFSnpwbDJBYXUxYmozUUNYUHM3OTZwZDNJYjhnTHozSnZVaC1Tajl5WjhDN2x2X0FYWEVxZ3Y?oc=5",
-      "level": "EMERGENCIA",
-      "color": "#dc2626"
-    },
-    {
       "id": "262737b25e0af047e302f4f80cacfbcc",
       "title": "¿Se sumará el plan de matanza del Gobierno a la mortandad masiva de lobos marinos provocada por el cambio climático, El Niño y el virus H5N1 en las costas de Chile? - ecoceanos.cl",
       "source": "Google News - Chile",
@@ -133,18 +37,6 @@
       "color": "#dc2626"
     },
     {
-      "id": "340f4161739ecf2d7651117ce04d7578",
-      "title": "Detectan foco de influenza aviar en el sur de Chile - prensa-latina.cu",
-      "source": "Google News - Chile",
-      "date": "2026-09-08",
-      "country": "Chile",
-      "lat": -35.6751,
-      "lng": -71.543,
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV0dPMnFpZUtyRGRCc2FJN004dGFHWl9PVjFRSXRXRjBONnJqbHNaMHhKXzZBMkZFWGMyRGtjVmJ4SURxVk80NVViWVFYTmh5aTNTMlBSNXpzQVV1akF4Ri1vcmVJTWhwd1g2YjJOMU1nd01lWXRXaGNidFFCekppUTRGaWJxYVZ0YnpLRVhvVFpLQ29Ddmdn?oc=5",
-      "level": "ALERTA",
-      "color": "#ea580c"
-    },
-    {
       "id": "d4e4a3e8e57f609b83b0d1f01175fd0a",
       "title": "¿Se sumará el plan de matanza del Gobierno a la mortandad masiva de lobos marinos provocada por el cambio climático, El Niño y el virus H5N1 en las costas de Chile? - Ecoceanos",
       "source": "Google News - Chile",
@@ -153,18 +45,6 @@
       "lat": -35.6751,
       "lng": -71.543,
       "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPdGs0eE95U1ZyazN2TkVwR2U4RkRRUEZ3RThWZjRCSzJUMjE3MlI4dEhRa0lWNFk5RndHVXYzTG9PTVIzTE0xRV92LWdEeUc5ckdrYnFHcUIwMWs3V1d2U3BUZDQ2R0dXR0xDclRrdEJwMXVVQnloRFo4Z0R1UG9FNjVOcHFHb001OUsyZ1FHT2t6TE93bHJkeG9hQzc0V0MzT3VzYVBlZWhtNzZod0dXY2dMWGZaSEZ1dmN2dEZSdU1zS2piWGVMUmZnWG1LMXRHeWVkbGRNM1ZTZXpkZjV2MlJvTDB2WTdvdG1iSWFUTnloZWxkTnJaVFBHQS1RVXk2ZUExYURxYmVlVXFIT01nLTM1U1ZSWUlNOW1IdE1NTXA?oc=5",
-      "level": "EMERGENCIA",
-      "color": "#dc2626"
-    },
-    {
-      "id": "3102504a09387d05379a9aa093b20c8f",
-      "title": "Detectan casos de influenza aviar en Los Ríos: SAG activa cuarentena sanitaria en Corral - ADN Radio",
-      "source": "Google News - Chile",
-      "date": "2026-09-08",
-      "country": "Chile",
-      "lat": -35.6751,
-      "lng": -71.543,
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYlBUdGp6bkFHaTEtYnJ1blZLVDRjaUFTN0JyM2lwOWxhLThaTGY5MFZuN1Zqb2RTdENCRl9EUC1rajVJTzlnV1VrUm5tSUxTYWFFOHNXN1pNN0hVd2JCMWFQM3EzVUxQRFcxeElCRFpBYWhFdTRtU0lDTDBJNUhDUzVaSm9PVkpCdGpSbnpTN0JWWUJpZjR0bTV2VXhHOHNtaEx3RmhrVnk3TTUxTEUzUkFvbDVHckc4Y3pyUy1NTkPSAdQBQVVfeXFMTXhheUdDOHlPMzY5SEdSRUpmQlVGTFNSbkY0a2VRNVVXdUJicTJ2QnVUd2hUQVhRc2tvMEcwYmU1ODJMWFFMZllfRUZydVI3c2xsRkN2NU1uMWp1M3NVcHZPZHMxLWs3cEZFSkIyNkZBM0dxdW1EcC0zN21udjRkMWFaWjVJdXFQT1F1Y0IyaXBIajU1bFhBZXFhajF2VVVFSnpwbDJBYXUxYmozUUNYUHM3OTZwZDNJYjhnTHozSnZVaC1Tajl5WjhDN2x2X0FYWEVxZ3Y?oc=5",
       "level": "EMERGENCIA",
       "color": "#dc2626"
     },
@@ -227,18 +107,6 @@
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLU93Z0V4czhDdVIxUXM2d0FtNkhXZWI2MDByVzNKUE10M1B1ZUpuRFlGZUw2blV2UTl6NzF5aW1MVEhHSGoxSlFwT3hSUjVsejl4cUlDc2JLaTVZLUFLZGpaQlRDQkJ4c2VsMC12WlAtdGM2bU96MFRIalZQWWhhYjdfbGdtOTlLQ0NhOUhMbkRjSTJTWUZxeEhuaWNBUXAwSWhoNG1Ebw?oc=5",
       "level": "VIGILANCIA",
       "color": "#ca8a04"
-    },
-    {
-      "id": "e7a015ab3fb56c03f071286a1eed90d0",
-      "title": "Foco de influenza aviar contenido en Colonia: fueron sacrificadas todas las aves del predio - El Observador",
-      "source": "Google News - Uruguay",
-      "date": "2026-09-08",
-      "country": "Uruguay",
-      "lat": -32.5228,
-      "lng": -55.7658,
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUkh1Y1RZRDhXV1NybldxNnM0LTVsdEd4SkUtRDU3Z2JHRXl3WWhCYUVTaDNJQW5NWmROYl9EcUtPSXE3dnhGYzF2TWdCTzlEcjJMVU5TT1BPU3pOSFpCM045Tl9aVzc5UzFmbUl0WW9Tb0V2OUhldmFUUUlQTWdyeDcwcmp4c0NfWWVIMW01QnBwdVRWb3N4WDVmb1pyZkVkcnIzSXRPMlEwTkZjdjJpcGVNbi1EdkxVd1lTU21wbnNBOGxwRTBWM19R0gHPAUFVX3lxTFBBLTJkNDJhVm5neHBMSVlONUcxWldMM0NOdjBvR1k1NUllM0lCOWJWeHVEd255MzRSek10NVFtbkMtU1Q4bGFsd1ZMbUlUaV9vUW9WRDBMZy13d1VYY0kwZXoxbTcxSWpQb2J0Ml9abUtzdnU0UklGSkhWSC1HbjZhbE8wSDEtZ2J0dkFpcDlsQ1NSNlZIYm1mT3hseFBmRTV1MnlYeU1pSWZoVTBWbnBDc1FjT0tzTFp5R19YRW5BUk9ocGVWS25mWGhpSkx4WQ?oc=5",
-      "level": "ALERTA",
-      "color": "#ea580c"
     },
     {
       "id": "0a895728c28e267257a31dcc80fd8810",
@@ -2977,5 +2845,5 @@
       "color": "#ea580c"
     }
   ],
-  "last_updated": "2026-12-06 22:40 UTC"
+  "last_updated": "2026-12-07 06:51 UTC"
 }
