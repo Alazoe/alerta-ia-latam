@@ -2807,7 +2807,19 @@
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaC1TYmFpUVMxNENfaGhnRWx4dWcxblliZUQ3NFo1Qi1BMF9VdFZRbDh4aUVEd1ZqV0VvbGwxNk5vTllkSnB3RVlUMGcwYXhMOEhxV0RwYXJMZzRnV2RYZlFjZ3IwRUwwdXNDNV9LdGNNejN6OGlmdzRtNFZhekZNX1ZFdHF1SThDVENCNDRkRDdkeENrckw5UXpWWlBKSFRnZlBJOWxHTDFYOExFdmtMclgxV3owQXpxeDBVWldyNA?oc=5",
       "level": "VIGILANCIA",
       "color": "#ca8a04"
+    },
+    {
+      "id": "de7b8fc496dde1f74d6e2887bc34d173",
+      "title": "Atendemos casos de influenza aviar AH5N1 en parque de Aguascalientes - Gob MX",
+      "source": "Google News - México",
+      "date": "2026-11-30",
+      "country": "México",
+      "lat": 23.6345,
+      "lng": -102.5528,
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWWZYdlBza3JBZ3JsdjI3NUJRQy1LaG5RNWNCNl9aV1FjaGctTThMNm9hYk83X1RzWnB0UlpIbUh5b2hPYTdqaUxWQlp3OFpsMU1KTVR0RXZJWl8wZHBlY1RuOXFveURzUnVnUFdBVzhEamxsUGdIY3NacDZ3WjJjWkdGcm5ZRjFKSFNsck9qYTRoSkp2X09mVDNGWnNtRE5tR3RMWFAyZGxKRFpXVzFtV0llMFhUZw?oc=5",
+      "level": "ALERTA",
+      "color": "#ea580c"
     }
   ],
-  "last_updated": "2026-12-08 10:12 UTC"
+  "last_updated": "2026-12-08 23:15 UTC"
 }
