@@ -1,66 +1,6 @@
 {
   "alerts": [
     {
-      "id": "e9c1c7054e4b696e6d9d1d4346105164",
-      "title": "SENACSA declara alerta máxima tras detectarse un caso de influenza aviar en Uruguay - elnacional.com.py",
-      "source": "Google News - Paraguay",
-      "date": "2026-09-09",
-      "country": "Paraguay",
-      "lat": -23.4425,
-      "lng": -58.4438,
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOalNxZnMxTkNOd0dKMEFZdF8tcTRIQ0dOc3RpeDZnUEJXSUMzQnFnWTBQRmRFSzVTMk9vSmFPU0NBdnBmaDFWRGVyLUpuNG54QzF2a0VQb0lfcW4wdTdUTmtLVHJzdUNUYTNQczhzcTZtbm9uWG9xUTBYT1JQRjhpTjJzT2NPeEFRNXlJSENLMVdlQy1hdGZvSjJYX0JvbG9WNGktc1ZmNk1EeFNHRWdySmRDQzl3azBE0gG-AUFVX3lxTE5rZXYtdUZuVXl2X2VVSXhmRmpha2NaeTRVdUhtUmxrVEhYNzVHNGYzVDY2Nncza0N6eGVJWXcxVFRCTHpnU1I5UVJudlozR0h3OXQ1V2ZTLXhTTXgyNi0teDRrbS1ZS3RtVUdaN2tqc0hoVWlINjRYeXQ5TW9DZGE3VjZFZ3FodlJfbW56dmQxeHRqcU9iTGVqbTJIR2lMVkZKYUNrWFJIUUMxMGJwS21UTTg4RnBqMUNpdEcwenc?oc=5",
-      "level": "VIGILANCIA",
-      "color": "#ca8a04"
-    },
-    {
-      "id": "c565eb618051b58dae991ca4b5be858b",
-      "title": "SENACSA declara alerta máxima tras detectarse un caso de influenza aviar en Uruguay - El Nacional - El diario de los lectores influyentes",
-      "source": "Google News - Paraguay",
-      "date": "2026-09-09",
-      "country": "Paraguay",
-      "lat": -23.4425,
-      "lng": -58.4438,
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOalNxZnMxTkNOd0dKMEFZdF8tcTRIQ0dOc3RpeDZnUEJXSUMzQnFnWTBQRmRFSzVTMk9vSmFPU0NBdnBmaDFWRGVyLUpuNG54QzF2a0VQb0lfcW4wdTdUTmtLVHJzdUNUYTNQczhzcTZtbm9uWG9xUTBYT1JQRjhpTjJzT2NPeEFRNXlJSENLMVdlQy1hdGZvSjJYX0JvbG9WNGktc1ZmNk1EeFNHRWdySmRDQzl3azBE0gG-AUFVX3lxTE5rZXYtdUZuVXl2X2VVSXhmRmpha2NaeTRVdUhtUmxrVEhYNzVHNGYzVDY2Nncza0N6eGVJWXcxVFRCTHpnU1I5UVJudlozR0h3OXQ1V2ZTLXhTTXgyNi0teDRrbS1ZS3RtVUdaN2tqc0hoVWlINjRYeXQ5TW9DZGE3VjZFZ3FodlJfbW56dmQxeHRqcU9iTGVqbTJIR2lMVkZKYUNrWFJIUUMxMGJwS21UTTg4RnBqMUNpdEcwenc?oc=5",
-      "level": "VIGILANCIA",
-      "color": "#ca8a04"
-    },
-    {
-      "id": "262737b25e0af047e302f4f80cacfbcc",
-      "title": "¿Se sumará el plan de matanza del Gobierno a la mortandad masiva de lobos marinos provocada por el cambio climático, El Niño y el virus H5N1 en las costas de Chile? - ecoceanos.cl",
-      "source": "Google News - Chile",
-      "date": "2026-09-09",
-      "country": "Chile",
-      "lat": -35.6751,
-      "lng": -71.543,
-      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPdGs0eE95U1ZyazN2TkVwR2U4RkRRUEZ3RThWZjRCSzJUMjE3MlI4dEhRa0lWNFk5RndHVXYzTG9PTVIzTE0xRV92LWdEeUc5ckdrYnFHcUIwMWs3V1d2U3BUZDQ2R0dXR0xDclRrdEJwMXVVQnloRFo4Z0R1UG9FNjVOcHFHb001OUsyZ1FHT2t6TE93bHJkeG9hQzc0V0MzT3VzYVBlZWhtNzZod0dXY2dMWGZaSEZ1dmN2dEZSdU1zS2piWGVMUmZnWG1LMXRHeWVkbGRNM1ZTZXpkZjV2MlJvTDB2WTdvdG1iSWFUTnloZWxkTnJaVFBHQS1RVXk2ZUExYURxYmVlVXFIT01nLTM1U1ZSWUlNOW1IdE1NTXA?oc=5",
-      "level": "EMERGENCIA",
-      "color": "#dc2626"
-    },
-    {
-      "id": "d4e4a3e8e57f609b83b0d1f01175fd0a",
-      "title": "¿Se sumará el plan de matanza del Gobierno a la mortandad masiva de lobos marinos provocada por el cambio climático, El Niño y el virus H5N1 en las costas de Chile? - Ecoceanos",
-      "source": "Google News - Chile",
-      "date": "2026-09-09",
-      "country": "Chile",
-      "lat": -35.6751,
-      "lng": -71.543,
-      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPdGs0eE95U1ZyazN2TkVwR2U4RkRRUEZ3RThWZjRCSzJUMjE3MlI4dEhRa0lWNFk5RndHVXYzTG9PTVIzTE0xRV92LWdEeUc5ckdrYnFHcUIwMWs3V1d2U3BUZDQ2R0dXR0xDclRrdEJwMXVVQnloRFo4Z0R1UG9FNjVOcHFHb001OUsyZ1FHT2t6TE93bHJkeG9hQzc0V0MzT3VzYVBlZWhtNzZod0dXY2dMWGZaSEZ1dmN2dEZSdU1zS2piWGVMUmZnWG1LMXRHeWVkbGRNM1ZTZXpkZjV2MlJvTDB2WTdvdG1iSWFUTnloZWxkTnJaVFBHQS1RVXk2ZUExYURxYmVlVXFIT01nLTM1U1ZSWUlNOW1IdE1NTXA?oc=5",
-      "level": "EMERGENCIA",
-      "color": "#dc2626"
-    },
-    {
-      "id": "f39b0db33345b03bc74ed5adc58ccc3c",
-      "title": "¿Se sumará el plan de matanza del Gobierno a la mortandad masiva de lobos marinos provocada por el cambio climático, El Niño y el virus H5N1 en las costas de Chile? - ecoceanos",
-      "source": "Google News - Chile",
-      "date": "2026-09-09",
-      "country": "Chile",
-      "lat": -35.6751,
-      "lng": -71.543,
-      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPdGs0eE95U1ZyazN2TkVwR2U4RkRRUEZ3RThWZjRCSzJUMjE3MlI4dEhRa0lWNFk5RndHVXYzTG9PTVIzTE0xRV92LWdEeUc5ckdrYnFHcUIwMWs3V1d2U3BUZDQ2R0dXR0xDclRrdEJwMXVVQnloRFo4Z0R1UG9FNjVOcHFHb001OUsyZ1FHT2t6TE93bHJkeG9hQzc0V0MzT3VzYVBlZWhtNzZod0dXY2dMWGZaSEZ1dmN2dEZSdU1zS2piWGVMUmZnWG1LMXRHeWVkbGRNM1ZTZXpkZjV2MlJvTDB2WTdvdG1iSWFUTnloZWxkTnJaVFBHQS1RVXk2ZUExYURxYmVlVXFIT01nLTM1U1ZSWUlNOW1IdE1NTXA?oc=5",
-      "level": "EMERGENCIA",
-      "color": "#dc2626"
-    },
-    {
       "id": "9ed5a832052d653ca02efee324498379",
       "title": "Detectan foco de influenza aviar en el sur de Chile - cronicadigital.cl",
       "source": "Google News - Chile",
@@ -2843,7 +2783,31 @@
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbHhCZGVSQVpoNGt6YkFZZTZyY2JoSkViSTdjTnU4b0NRYk1TbHRzaUFjcklZZVcxQXVQZFVVa0dORVBDQ082Rnh3QzNrekVYR3NMNWtCdDRIdFktVHdmUWsxNjFEc3VkbUQxNExZMWhpSXVjX2k0MXNYVVl2VjBKX3pvLTl5ZWNITkZULU1RRGRqWlFQeWVmbVp4SGdwZno4RXBsRzRqbEdKemNQSU9R?oc=5",
       "level": "ALERTA",
       "color": "#ea580c"
+    },
+    {
+      "id": "44ae04d46a353b74d456cecdd8f889cd",
+      "title": "Comenzó el ciclo de seminarios intersectoriales para fortalecer la prevención, vigilancia y respuesta a la influenza aviar en Argentina - OPS/OMS | Organización Panamericana de la Salud - Pan American Health Organization (PAHO)",
+      "source": "Google News - Argentina",
+      "date": "2026-11-27",
+      "country": "Argentina",
+      "lat": -38.4161,
+      "lng": -63.6167,
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTS1BZGE0Ti14VHRrT1JEcVdWWFIwcmZ0a2pVdTZwb2dXUVRRYmhHemwxQzBLQ29TTm9Way10Tzk5cnU4OGhPQnhMdUVfYVc5MHZmTWg1blVfWDVSbGVqd3VTTU5VbWNMZFBKa2hnV25tVjhtNHNyZTJtTGs1NVZ5WW0xR1F2NkdDU05jTVN5OWdrSTliengyWmlUWUM3OXFXVmh2LV9NMENUNWxYQXppWFc5WlBrWlZMb3RaMGprRWU?oc=5",
+      "level": "VIGILANCIA",
+      "color": "#ca8a04"
+    },
+    {
+      "id": "b181019b9d3edc0adaec340e5c4f52c0",
+      "title": "Alerta internacional por influenza aviar H5N1: OMS confirma contagios humanos y una muerte - HSB Noticias",
+      "source": "Google News - Colombia",
+      "date": "2026-11-26",
+      "country": "Colombia",
+      "lat": 4.5709,
+      "lng": -74.2973,
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaC1TYmFpUVMxNENfaGhnRWx4dWcxblliZUQ3NFo1Qi1BMF9VdFZRbDh4aUVEd1ZqV0VvbGwxNk5vTllkSnB3RVlUMGcwYXhMOEhxV0RwYXJMZzRnV2RYZlFjZ3IwRUwwdXNDNV9LdGNNejN6OGlmdzRtNFZhekZNX1ZFdHF1SThDVENCNDRkRDdkeENrckw5UXpWWlBKSFRnZlBJOWxHTDFYOExFdmtMclgxV3owQXpxeDBVWldyNA?oc=5",
+      "level": "VIGILANCIA",
+      "color": "#ca8a04"
     }
   ],
-  "last_updated": "2026-12-07 21:30 UTC"
+  "last_updated": "2026-12-08 10:12 UTC"
 }
