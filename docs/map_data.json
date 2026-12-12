@@ -2819,7 +2819,31 @@
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdW5WcnYtVzYyM0YyVGxKbFJYb1F3VFRSd0V4eEwxeGo4WDliOGExdjA1WjB3S2FjcmIyaGZsdjRjeVdqbzBiQ04tNnRLRXFWa1R0NDVuT1NUaE1mZThUYmlEYloxMzZIM1lxQjF6MnU1cGZIM2Q2ZmFsUzlVaGprTGRmazBXUjdCMzM4dl84Y0tCU2RmZDdCOUtfZl9mRWZwWGZwaGJwS1J1b2V5bmNheHFjSWo4LWFwaHRnSWxkd1VBcmJfQm4wLXpCRS1jbUtKU2pKUVlTYw?oc=5",
       "level": "ALERTA",
       "color": "#ea580c"
+    },
+    {
+      "id": "f2fa0b5a96c6a8a8628ba7b36aa2e18f",
+      "title": "Influenza Aviar en Zoológico de León: Mueren 15 Ejemplares y Refuerzan Medidas Sanitarias - N+",
+      "source": "Google News - México",
+      "date": "2026-12-12",
+      "country": "México",
+      "lat": 23.6345,
+      "lng": -102.5528,
+      "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOS2JUenJ5a0ttU3liODVJRHUwazFXS1ZtX1VLdXZ0d3pRLUkzV1Y2Z1RNSDNpZ3JJMU1OSTZfcFYxUzNIV042YzFYYXZXallySTJ0eWIzcFlNVVBCWGJNWTg4ZE43YXozV3MydnlKMlhqc3JBaU1mcTJPV3F3WXhCaHRuaTZZXy1PdGtoWm1wdlFpVzZPM25SU2g5WW9yamQzZXQ4LUhWSDRGOU9DUFpaMTF1X0dFQldhb3k0TG5TNDJDSE1BMTFMZWg3TFJqdDdjMi00R0ZkbXJvMDRtcnZqcVRkRE81dkJwWExVWmhKb0ROd3BCd3VONXpjRUV0OHE3cGpIWTNNVXJSZHRjMC1Pd1R4dFJiZ2dzSVl6YnlsNnVmcklGVG1aejRwZEJDeElZX0R3b196dk5FY0VlUkpoYm9aRmdqQVV3SDBv?oc=5",
+      "level": "ALERTA",
+      "color": "#ea580c"
+    },
+    {
+      "id": "ddbf6c68bc0883aa8e2c0c072b4cd3d6",
+      "title": "Senasa confirma brote de influenza aviar H5 en aves de traspatio en Copán - www.laprensa.hn",
+      "source": "Google News - Honduras",
+      "date": "2026-12-09",
+      "country": "Honduras",
+      "lat": 15.1999,
+      "lng": -86.2419,
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMmR2Yjh4LWE3OHlJUmE2SXlDOGxmWW8yYlp6blVtSU1WWHl6MDJuaFpaV3lYRWplZjFFYW9UNnNTaThRbGN5LUpyZjNicWlRZVlLdndZQTViUHpHVHRETlBnVTVaWURzNU5BV1BFMVFXZW10cU5YbDMyb1NUT21YQnRWV0RzSk0weDl3djE2NUQ1cXB2cng5M25saFdHWWlqQUw5bUlHU0lnb0hVVl9OaU41Ukk?oc=5",
+      "level": "ALERTA",
+      "color": "#ea580c"
     }
   ],
-  "last_updated": "2026-12-12 05:22 UTC"
+  "last_updated": "2026-12-12 23:46 UTC"
 }
