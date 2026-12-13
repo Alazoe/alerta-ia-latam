@@ -169,18 +169,6 @@
       "color": "#ca8a04"
     },
     {
-      "id": "2f6fcdd8c98b8f926109bf3af0684d80",
-      "title": "Argentina confirma un nuevo caso de influenza aviar H5 en Buenos Aires - avinews.com",
-      "source": "Google News - Argentina",
-      "date": "2026-09-14",
-      "country": "Argentina",
-      "lat": -38.4161,
-      "lng": -63.6167,
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUHFOQjRnV3djZmhSa0V3OTdrcnZ1alZpZ0I4RlgtbTFzZlNCZWZMRkRFZTNUUnptd0t4X2pJVXNVQUtTWjN1Y3QxTmZHMGwwdUVVTHdyTWlpR0dNNlBHOUMtTlV5NGFOQmcwdkpETXhzVE55Z1lxbTVHbkJwYVozcg?oc=5",
-      "level": "VIGILANCIA",
-      "color": "#ca8a04"
-    },
-    {
       "id": "8aeef4084bc1ac16d43f9025d1ba8593",
       "title": "Perú se declara libre de influenza aviar: tres países serían el próximo destino para sus envíos de ave y cerdo - Infobae",
       "source": "Google News - Perú",
@@ -381,18 +369,6 @@
       "lat": -38.4161,
       "lng": -63.6167,
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa1lEbXE4RlN3MmJsSFJtc0tUck10OXFIdHluSzVoVzNaRDBhTzlra0p3SG4xLW5NMEJqZy04UERkNGF2ZVJrM3dzTEtUWjBzMkJ0aE16NHN3eVlzQ2E2MmNnc3o0bWVhSXNIOUxHd3RNaG8tMERta3k0YmdIdGZQeF9YcVdjVFZrblhSQ3JENG1CWVFsVlBlM2pERnZFN3hxRWJ0TWV0UF8xMjYzU280RlFYRk9EMzN1VVA1NHpTaTJlNXRxcVpkM2RsRQ?oc=5",
-      "level": "VIGILANCIA",
-      "color": "#ca8a04"
-    },
-    {
-      "id": "856b842b4bb86c10b1e39cb789a191de",
-      "title": "Argentina confirma un nuevo caso de influenza aviar H5 en Buenos Aires - avinews.com",
-      "source": "Google News - Argentina",
-      "date": "2026-09-14",
-      "country": "Argentina",
-      "lat": -38.4161,
-      "lng": -63.6167,
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNFh3Y09aRjI3RlppTzRreTdIZExuUUQxZzd2WllHdjJ2ZExCOXpWOF9qLW41b2xxMWpjUElkMU9XcG42OE5tVjVNX3V1UW9Bb2VoUmtJSnljRm5RMHRPd0hRbGFjNW5oeE5mOUxKNktlY3hERDJ5QWpXZEhFYVlpUjFTMHNlZw?oc=5",
       "level": "VIGILANCIA",
       "color": "#ca8a04"
     },
@@ -2845,5 +2821,5 @@
       "color": "#ea580c"
     }
   ],
-  "last_updated": "2026-12-12 23:46 UTC"
+  "last_updated": "2026-12-13 12:11 UTC"
 }
