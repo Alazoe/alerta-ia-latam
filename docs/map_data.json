@@ -2819,7 +2819,43 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMmR2Yjh4LWE3OHlJUmE2SXlDOGxmWW8yYlp6blVtSU1WWHl6MDJuaFpaV3lYRWplZjFFYW9UNnNTaThRbGN5LUpyZjNicWlRZVlLdndZQTViUHpHVHRETlBnVTVaWURzNU5BV1BFMVFXZW10cU5YbDMyb1NUT21YQnRWV0RzSk0weDl3djE2NUQ1cXB2cng5M25saFdHWWlqQUw5bUlHU0lnb0hVVl9OaU41Ukk?oc=5",
       "level": "ALERTA",
       "color": "#ea580c"
+    },
+    {
+      "id": "fe0f0eb22d5f5d123c55bcfc9d53c3ed",
+      "title": "Alerta sanitaria por el virus H5N1: Colombia refuerza la vigilancia ante el avance - HSB Noticias",
+      "source": "Google News - Colombia",
+      "date": "2026-11-27",
+      "country": "Colombia",
+      "lat": 4.5709,
+      "lng": -74.2973,
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV21SX3VRWjl6X19TbDFXNURnaXpJU2FJZTJjWWNEQlExTnh3T1EzY19JZWk1NmgybDdjcnIzMnZaTU9jMDRYMjNWa080UVJDQnJobTIwLTlkRDVkQ2pOU3k1VEs2YTlwSFNCcnVJMERUbTVPUVBjNVdDc1p3MnFNMkIxdHlQaGxGZTZYVlluRl9ncjMyTEFkbnBfbm51a2k4Ml95aW1iaXVja2lidld6dm50SmQ?oc=5",
+      "level": "VIGILANCIA",
+      "color": "#ca8a04"
+    },
+    {
+      "id": "eafcd69eabe1dc15150bfd807c056b17",
+      "title": "El INS reporta cuatro focos de influenza aviar H5N1 en aves de patio de Remolino, Magdalena: el ICA puso en cuarentena una vereda - Mas Colombia",
+      "source": "Google News - Colombia",
+      "date": "2026-11-12",
+      "country": "Colombia",
+      "lat": 4.5709,
+      "lng": -74.2973,
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zM3BYUFZoZTdRVkY0bmptU0s0VU84SlJpcjQxWjBQT0N3djJqS0lORGRWYWEtXzNfTHpXUmpLbnd1T3EtR0tXQzdvZnNmamIyQ3l6ekVBOTcwejFtcGtoUTJvSEo3T2N3dzQ4?oc=5",
+      "level": "ALERTA",
+      "color": "#ea580c"
+    },
+    {
+      "id": "554b989ff1ad08b1c3d42347a31b5963",
+      "title": "Más allá de la influenza aviar: La amenaza de las enfermedades respiratorias en aves - Boehringer Ingelheim",
+      "source": "Google News - México",
+      "date": "2026-12-10",
+      "country": "México",
+      "lat": 23.6345,
+      "lng": -102.5528,
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOZlk4b25hcFBWWmVFcWZiY3IxS1JSekptQXBoQVVCTnBlYnJFRWpCc1YzR3k3c2lMWS0wTmJpekhoQm93VEVhSXJMeW5zX1ZIa3llX01QWXJhd1NUQmY2OElROFI1Y2dWWTNEV201VS0xaVA5cGRGME1ERG44dU5RTnRYM3pZV2d3S2dZMkdqSzFXbjdibjlUNFpKWjBKS1NfVlJ4WWFfZGJFSVhKaGdTa1pwVllrUnR5UzV4QWhTLTdWYXJhZWxGamdVdWVNaWFuQUhQcEs1Yko0dUhTeVRlNjFxbUkzaXh2RThuNktNa1FqRHo2eTRpWS0zV2Rza2FEeTNSMg?oc=5",
+      "level": "VIGILANCIA",
+      "color": "#ca8a04"
     }
   ],
-  "last_updated": "2026-12-13 12:11 UTC"
+  "last_updated": "2026-12-14 06:08 UTC"
 }
