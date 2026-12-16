@@ -1,54 +1,6 @@
 {
   "alerts": [
     {
-      "id": "07cc8ef8348e477752ae1f3a01711325",
-      "title": "Buenos Aires: Se detectó un caso de influenza aviar en aves de traspatio en Carlos Spegazzini - Data Portuaria",
-      "source": "Google News - Argentina",
-      "date": "2026-09-17",
-      "country": "Argentina",
-      "lat": -38.4161,
-      "lng": -63.6167,
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLU93Z0V4czhDdVIxUXM2d0FtNkhXZWI2MDByVzNKUE10M1B1ZUpuRFlGZUw2blV2UTl6NzF5aW1MVEhHSGoxSlFwT3hSUjVsejl4cUlDc2JLaTVZLUFLZGpaQlRDQkJ4c2VsMC12WlAtdGM2bU96MFRIalZQWWhhYjdfbGdtOTlLQ0NhOUhMbkRjSTJTWUZxeEhuaWNBUXAwSWhoNG1Ebw?oc=5",
-      "level": "VIGILANCIA",
-      "color": "#ca8a04"
-    },
-    {
-      "id": "0a895728c28e267257a31dcc80fd8810",
-      "title": "Influenza aviar: SENASA confirmó un nuevo caso positivo en Buenos Aires - NewsDigitales",
-      "source": "Google News - Argentina",
-      "date": "2026-09-17",
-      "country": "Argentina",
-      "lat": -38.4161,
-      "lng": -63.6167,
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ2xhczVOZTZsY29RZkZlNkxjWnFMV0stUEtsOXBEYlVrQS1tQ3duM0s1SUJEc2l0ck1GV0QwMzhla0JSMXI0cGJSVmxaVzRVQkFfRVZ6M3hENzE0TGVQUDhDU2l4VzFoNXZ5OFdRSTVfSHA1QWJ1WkFLQndlNVRaNXRiajNrYnZKMzU2cmFsY2VQbHFpYXJuYUZpS05mMTZlZG01aEZnWGdkZC16Q2hHek0xUQ?oc=5",
-      "level": "EMERGENCIA",
-      "color": "#dc2626"
-    },
-    {
-      "id": "41d00cfe6e602ee2beddbc4f60646a2c",
-      "title": "Influenza aviar: MGAP recuerda reforzar las medidas de bioseguridad - GUB.UY",
-      "source": "Google News - Uruguay",
-      "date": "2026-09-17",
-      "country": "Uruguay",
-      "lat": -32.5228,
-      "lng": -55.7658,
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRl9fM3ZhaWhqT1VFdHVwWktLRzB2WUlKQXU4Rmd4cXliMGE4YW82dWJzYi1teVZva0RlQzl3OE1lZ2dMMWp6T0xrMnhwbjVqRDJEU3cxYmEtb3VvaDVHT3duSDhqOUJwa3VHZ0dBWGRwdlc1aGlJbDFzTll0M3ZuZ1NvaVBndENROUlFaEE4aUxiZXh4TVR5b3Vqa0JmakxSUC1iVzhGTl9tOWx5eEItN1BqY0t3SllsOWlYRm9zM3I3cGpDODZlYWRlTXd4b29nNVMxVnVR?oc=5",
-      "level": "VIGILANCIA",
-      "color": "#ca8a04"
-    },
-    {
-      "id": "977874f29f88bb4959c1112bd5488d77",
-      "title": "Alerta por influenza aviar: SENASA confirmó un caso de IAAP H5 - Revista Chacra",
-      "source": "Google News - Argentina",
-      "date": "2026-09-17",
-      "country": "Argentina",
-      "lat": -38.4161,
-      "lng": -63.6167,
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdVNvbmFQTzVUbUVJVHNhSHJGZVJfaVRtZ1B6VDI3UUNfYXg1czBDSTZvYUZPTkJFUnA0UkVWTlVuOTNWbmxhd2RlTVBZVEhhdVpLVDQxX0MzRHYtdWdZR1Y4OS1oeGE1b1d5bnYtRGRTZFdHRzBsdTNCS3Rwa0lTQ2F2em5zNVdlQUZBZXFyUWt6NUhKeHRlQzV5QVlkb3c4bWJiZl9aMTZRelNn0gGoAUFVX3lxTE1Nc3AxTnlSbnh1cHNCSVVobFBrTnJGUjdvdnJtX2ZCV3NUT3o1YVkwRzZVbExfTXdXcnByMlpPY1hKcDVsOWFGV2xTMG1QZDh3TFZrWFZJbXg5akxIaUczN2pQS3AwWWt1ZnFPNUNObGpBUEVSWC1OVW44THdrVl9pSXVwenI0Nk83V3pvMzRLZkhrSTV0dEpHLWlhQVpoa3NPSktDT3piSg?oc=5",
-      "level": "VIGILANCIA",
-      "color": "#ca8a04"
-    },
-    {
       "id": "da27f80af9680886c79b879473cb1639",
       "title": "Chile reanuda exportaciones avícolas tras brote de influenza aviar - musicaynoticias.cl",
       "source": "Google News - Chile",
@@ -61,18 +13,6 @@
       "color": "#ea580c"
     },
     {
-      "id": "860cc3df74e32c8ef5e40eba9cb53ac5",
-      "title": "Alerta por influenza aviar: SENASA confirmó un caso de IAAP H5 - revistachacra.com.ar",
-      "source": "Google News - Argentina",
-      "date": "2026-09-17",
-      "country": "Argentina",
-      "lat": -38.4161,
-      "lng": -63.6167,
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdVNvbmFQTzVUbUVJVHNhSHJGZVJfaVRtZ1B6VDI3UUNfYXg1czBDSTZvYUZPTkJFUnA0UkVWTlVuOTNWbmxhd2RlTVBZVEhhdVpLVDQxX0MzRHYtdWdZR1Y4OS1oeGE1b1d5bnYtRGRTZFdHRzBsdTNCS3Rwa0lTQ2F2em5zNVdlQUZBZXFyUWt6NUhKeHRlQzV5QVlkb3c4bWJiZl9aMTZRelNn0gGoAUFVX3lxTE1Nc3AxTnlSbnh1cHNCSVVobFBrTnJGUjdvdnJtX2ZCV3NUT3o1YVkwRzZVbExfTXdXcnByMlpPY1hKcDVsOWFGV2xTMG1QZDh3TFZrWFZJbXg5akxIaUczN2pQS3AwWWt1ZnFPNUNObGpBUEVSWC1OVW44THdrVl9pSXVwenI0Nk83V3pvMzRLZkhrSTV0dEpHLWlhQVpoa3NPSktDT3piSg?oc=5",
-      "level": "VIGILANCIA",
-      "color": "#ca8a04"
-    },
-    {
       "id": "cd4325f1a0bb3edbac957e34a3d4972e",
       "title": "“No afecta el estatus sanitario”: detectaron un caso de influenza aviar en un municipio bonaerense - La Nación",
       "source": "Google News - Argentina",
@@ -81,30 +21,6 @@
       "lat": -38.4161,
       "lng": -63.6167,
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbHRQYW92YlZuTlJzeVUtV0NHUnV0Y0NXWVo3OG1PZmhqc1huUVo3NmZFOWxTaXNZTjdWaTItb05xdHJnc1ZHR2pnRGtOX0hmeXZXQjhsRDJRaUI2VVlqMTFoU3QtdmN2YzdHdTR1SWI2MUhwSndfdUZndi1LeXNwRENNVjZYTlhPbUdxVW1jZlF1MmJ5eGxySTBWTG1ZUTk3S3NhMmphdDdoSXYxMXpMbkxlQ3VxazN0THE4dkl3YVc2b1IwWlh6MFFfeFlGNmR0aVRaMG1pamZ2XzhZTkR1SGN3S0hJUQ?oc=5",
-      "level": "VIGILANCIA",
-      "color": "#ca8a04"
-    },
-    {
-      "id": "8fbb2697650ea2454d1a2ac7e4330c05",
-      "title": "Influenza aviar: MGAP recuerda reforzar las medidas de bioseguridad - gub.uy",
-      "source": "Google News - Uruguay",
-      "date": "2026-09-17",
-      "country": "Uruguay",
-      "lat": -32.5228,
-      "lng": -55.7658,
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRl9fM3ZhaWhqT1VFdHVwWktLRzB2WUlKQXU4Rmd4cXliMGE4YW82dWJzYi1teVZva0RlQzl3OE1lZ2dMMWp6T0xrMnhwbjVqRDJEU3cxYmEtb3VvaDVHT3duSDhqOUJwa3VHZ0dBWGRwdlc1aGlJbDFzTll0M3ZuZ1NvaVBndENROUlFaEE4aUxiZXh4TVR5b3Vqa0JmakxSUC1iVzhGTl9tOWx5eEItN1BqY0t3SllsOWlYRm9zM3I3cGpDODZlYWRlTXd4b29nNVMxVnVR?oc=5",
-      "level": "VIGILANCIA",
-      "color": "#ca8a04"
-    },
-    {
-      "id": "9ee1e356aadd731162c21bca2b633624",
-      "title": "SENASA confirmó un caso de Influenza Aviar en aves de traspatio - Agritotal",
-      "source": "Google News - Argentina",
-      "date": "2026-09-17",
-      "country": "Argentina",
-      "lat": -38.4161,
-      "lng": -63.6167,
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT0gyRFJpM2tFc085bkY3eHp4ZEZhdFB3N0NEMUs2NUxuX0hkY0NVUF83MEJXWGVOMWhWRkFZRzBlRzFiS2MwMVJ0Q1J1OGY2OFhlTHktdzQ4NDFCZWtfNXBCREQwTHBsZlFWRG1BeVo0Q0VGNVd2V29PNDB3d3lZakQwb2MzMTg5VHN1MDg3eFFFamg2bUFhMWNkbVg1SV9MUWc?oc=5",
       "level": "VIGILANCIA",
       "color": "#ca8a04"
     },
@@ -201,18 +117,6 @@
       "lat": -38.4161,
       "lng": -63.6167,
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa1lEbXE4RlN3MmJsSFJtc0tUck10OXFIdHluSzVoVzNaRDBhTzlra0p3SG4xLW5NMEJqZy04UERkNGF2ZVJrM3dzTEtUWjBzMkJ0aE16NHN3eVlzQ2E2MmNnc3o0bWVhSXNIOUxHd3RNaG8tMERta3k0YmdIdGZQeF9YcVdjVFZrblhSQ3JENG1CWVFsVlBlM2pERnZFN3hxRWJ0TWV0UF8xMjYzU280RlFYRk9EMzN1VVA1NHpTaTJlNXRxcVpkM2RsRQ?oc=5",
-      "level": "VIGILANCIA",
-      "color": "#ca8a04"
-    },
-    {
-      "id": "42e1bd55fb963dcab8cf8d3811065966",
-      "title": "Uruguay refuerza las medidas de bioseguridad ante la circulación regional de influenza aviar - avinews.com",
-      "source": "Google News - Uruguay",
-      "date": "2026-09-17",
-      "country": "Uruguay",
-      "lat": -32.5228,
-      "lng": -55.7658,
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qbGVXOTF0X3JoTkpvSEhHaHhXUUlMc2d1M240QWtsMEdsR2RiYkFCMzRNRHpjY21ndXo0TC1QcDNMang1NERxeXdObE5KNDNIQ0U1MW5jUUpCdzZWVXJKaEZCcXZMT3NIejlHdmVaQUwyb00?oc=5",
       "level": "VIGILANCIA",
       "color": "#ca8a04"
     },
@@ -541,18 +445,6 @@
       "color": "#ca8a04"
     },
     {
-      "id": "1e525796027f73b5522211eb7ac6ba40",
-      "title": "SENASA confirmó un caso de Influenza Aviar en aves de traspatio - Agritotal",
-      "source": "Google News - Argentina",
-      "date": "2026-09-17",
-      "country": "Argentina",
-      "lat": -38.4161,
-      "lng": -63.6167,
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT0gyRFJpM2tFc085bkY3eHp4ZEZhdFB3N0NEMUs2NUxuX0hkY0NVUF83MEJXWGVOMWhWRkFZRzBlRzFiS2MwMVJ0Q1J1OGY2OFhlTHktdzQ4NDFCZWtfNXBCREQwTHBsZlFWRG1BeVo0Q0VGNVd2V29PNDB3d3lZakQwb2MzMTg5VHN1MDg3eFFFamg2bUFhMWNkbVg1SV9MUWfSAaABQVVfeXFMTUFnQmZnUG5MQVE2QndlN1J1d01lSWxLdkJxeld0b2FBMzBmVkY3OFZTdlhMeVhlYmtJXzQya01GZ1JXYThWd2NDTThSUEVGUUYyeUVZckwtSGhzOEJlNGhIUHdtVmpkQUQ4dXZXR3otVHRKLUtGMGh6aTNqQnpLZjNIOUhvQThJZl9GSzJ4QmhCc0tfR2pSWHJBNmJmeVVINg?oc=5",
-      "level": "VIGILANCIA",
-      "color": "#ca8a04"
-    },
-    {
       "id": "9fbdc74b406b340d583a95ac375b14b4",
       "title": "Honduras vuelve a ser país libre de Influenza Aviar - Jambalaya News Louisiana",
       "source": "Google News - Honduras",
@@ -849,18 +741,6 @@
       "lat": -9.19,
       "lng": -75.0152,
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa0RsdVdjOXRXSWUzWEZfZzliLXlHOHhXYW0wZXZuMUhpX1lmc1U3Z3hTSHBqWUNYMGtLaEdteXBtWHliSkdaODJabXkyaUZUbjRndmFOMnpjbFlMSW1ad1g3T2laSzhTcDhqNmM5X1lQYUZwQkdQWGhGeW13RmNNWXNxSkVPaXlSeGhyN1d5X2pad25jRl81Y3NkUQ?oc=5",
-      "level": "VIGILANCIA",
-      "color": "#ca8a04"
-    },
-    {
-      "id": "1b887e7a44a3cd795e72bf6d8645633d",
-      "title": "SENASA confirmó un caso de Influenza Aviar en aves de traspatio - Agritotal",
-      "source": "Google News - Argentina",
-      "date": "2026-09-17",
-      "country": "Argentina",
-      "lat": -38.4161,
-      "lng": -63.6167,
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTFo2dF9HTFJjZ0p4dzdHYTlOLTgtUld2V3lCMElxYXJpdUV5czhOM2RwQW5WdU9wZTlabG1DdTNscDJTWjY1czRUSmtXLXdfTHBIOXpyVnRSdXJlZWNiWlh2THFrTlFHdjZnb3hJWTRQbVM0ZjdCeUJXalpfMFk5dVpQLWNub2JBcG1LM2JiMWVheHRIWXkyQ01wQVdnQ2lNclQydHloejBTeEXSAaABQVVfeXFMTUFnQmZnUG5MQVE2QndlN1J1d01lSWxLdkJxeld0b2FBMzBmVkY3OFZTdlhMeVhlYmtJXzQya01GZ1JXYThWd2NDTThSUEVGUUYyeUVZckwtSGhzOEJlNGhIUHdtVmpkQUQ4dXZXR3otVHRKLUtGMGh6aTNqQnpLZjNIOUhvQThJZl9GSzJ4QmhCc0tfR2pSWHJBNmJmeVVINg?oc=5",
       "level": "VIGILANCIA",
       "color": "#ca8a04"
     },
@@ -2209,30 +2089,6 @@
       "color": "#ea580c"
     },
     {
-      "id": "b2890ad708c9e08ced9fcbd9f0fe2fd3",
-      "title": "Detectan influenza aviar en aves de traspatio en Carlos Spegazzini - Vet Market",
-      "source": "Google News - Argentina",
-      "date": "2026-09-17",
-      "country": "Argentina",
-      "lat": -38.4161,
-      "lng": -63.6167,
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU1d4RWp4VWhWWUp3R09iQmRFVVJVLVg5cU95RnBLTzNJXzgteU5mYUtKQmk1UkZOYjk0MVJPOXJxRkZ3WnRnZlEzcDQzMzZfODl4SzF4WlRONzQ4T1AtdjZUOUdGRi1TZ0dzdGh5WWZoc2dnTEpHSGFBVEUzaS1HckZFd051bnJjcGJFTmNFd2FQdWJYM0VNOWhuQ3Q2NTZaRTEwXzlmQl9CWVhv?oc=5",
-      "level": "VIGILANCIA",
-      "color": "#ca8a04"
-    },
-    {
-      "id": "a27d6cc0ca878828e4cfcd376436b37b",
-      "title": "Influenza aviar: detectaron un foco en Buenos Aires, pero el Senasa asegura que no afecta las exportaciones - Agrofy News",
-      "source": "Google News - Argentina",
-      "date": "2026-09-17",
-      "country": "Argentina",
-      "lat": -38.4161,
-      "lng": -63.6167,
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRjdVV1ltaDBkcHhOSFFCdXZhZXJLckhMSEVNdzNuMGJGSU0zRkFDWkQxUlpMNl9KY29WU1hNejNoWkoxcUt1N3pEcUhjMmw5anByNmdybUt2cEVnT0pPSlVPYWZNSGoxaDRxU19IWURlTER4ZVJWaTV3UHdGdTFuSGt4OWQyYTFfUE5yclIyM2Rad0I5Y1lMWVBEWm50NWh5RGZ5U0dhOHN0S0V2eEt1SzNYQzlXMjR1ZEx3aFZiamZxY28?oc=5",
-      "level": "ALERTA",
-      "color": "#ea580c"
-    },
-    {
       "id": "2ce8a8cbc3666b3a0d1a5121d902d912",
       "title": "Secretaría de Salud descarta riesgos en personas por influenza aviar en Zoológico de León, recinto permanece cerrado temporalmente - Infobae",
       "source": "Google News - México",
@@ -2855,7 +2711,19 @@
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWVE4bWUwLVc0SmRzNkd1RkNrRld0TC1HdDJwbFJjZjhqc3FnUHZmdXNrdUdpLWFYWXJ1cnVBRXlCekxTVWJtWmFmRVJxZWg1OGhJVUVoNkVMM3A1ME1xLWFYOFdmelNHREQ5Y2hocURzLUJQY2hEYkZVRk4xRUZqeDJJRkVjMkNiWWJYLXh5aUJUQWlXc2E5Q19rZjBGcTlEZ2Y5TEZzXzQ4QUNKVFN6SEhXZ084a0VLek9rc3QwU2NpR0l6YU5zRg?oc=5",
       "level": "ALERTA",
       "color": "#ea580c"
+    },
+    {
+      "id": "d191b7885f40da36073578cd3f99f428",
+      "title": "Argentina fortalece la preparación frente a la influenza aviar mediante una evaluación intersectorial de riesgos - Pan American Health Organization (PAHO)",
+      "source": "Google News - Argentina",
+      "date": "2026-12-15",
+      "country": "Argentina",
+      "lat": -38.4161,
+      "lng": -63.6167,
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbm0zUE9LYjZmck4wSnBNNnFuN0QtTllvalJXUmhXSkxLejFXRlZheHYyeVRfQXZyTDdGX1EyTWU2MjRBNUZxWlZjR1Z5VEctV3RvcHFEd3ZMTS1yNzFuM2Nvd2Nfd1hYVEJUbjRqS01JQUVFUzhyNUVTZDI0dTlxcmtJc1hhTGc5ZzByWkZlZi1xR0Q4THpObmVUdzMyZmdrRlRsTDZYRkFsN0pHb2FRcDE4NFduZjZ6N3c?oc=5",
+      "level": "VIGILANCIA",
+      "color": "#ca8a04"
     }
   ],
-  "last_updated": "2026-12-15 04:37 UTC"
+  "last_updated": "2026-12-16 03:31 UTC"
 }
