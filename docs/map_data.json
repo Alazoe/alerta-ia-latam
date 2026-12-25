@@ -2831,7 +2831,55 @@
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM1NvXzlkcjNfMlFuSGxEZmpsdUc1RmNNYnB0Wk1ZV0JHMW5NTEFRV3oxaGpqazg4cHFrM0dzNFZ4UnNXLVlKcnlrNHRaS3prZ05OZ015eHFSTDRsaEZTWkI0ZHNxZW9sMmZrVXFyNHdiUFRxUnJCZ1Nkc2lqWmlSSmI0eGtCdWZHVEZqWlhiNHJnMWt6dXBkMTJ1UFNUZzJKTGRZTjlfWDRCalFqSExVaWRuaXY4RXVENllxdm5BZV9GdUU?oc=5",
       "level": "VIGILANCIA",
       "color": "#ca8a04"
+    },
+    {
+      "id": "158127ed5608e4074d97a54e38709166",
+      "title": "Detectaron influenza aviar de alta patogenicidad en Buenos Aires - Agritotal",
+      "source": "Google News - Argentina",
+      "date": "2026-12-01",
+      "country": "Argentina",
+      "lat": -38.4161,
+      "lng": -63.6167,
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbWpDTXZGRC1nTGhiM0lWemtYWjRJd00talJleEIydE5Vd0xjWDlzdjhzS0NwZUZkQjhuc0lYYkdLOG9KZTZnVmtpaUlWTFh0M0pEZV82aksyXzhGR2ZaMDVrWWliVkZEU1BTRTRuaF9hYkEyb0FOTHNBbUdYQTdpaFpYbTdXOWNNeGc3dG52TGxzM1F3eEIteFo0Sk11V2RMclQ0V9IBmwFBVV95cUxOWUdpRVlmV3lPOEhUUTZlbEdNekxCbGNuM2xHdERheXBpZTNOdmpCS2pPWl9kUzNySi1vSG1Obm9KdEs1eHRLQ2tpeHJNRXBoMmliYWNsdlUwREg0UWZ4T1FVSVdOcUE4VzhOb2k1cDFubkR4ak9YNXhObURXRmtNTkVUa2wyc2o4SHMxR0hPbkoyLXh2ejhfcGpvaw?oc=5",
+      "level": "VIGILANCIA",
+      "color": "#ca8a04"
+    },
+    {
+      "id": "6e72f93d48a16e46fc1c21c63e5c2dcd",
+      "title": "Suspende Agricultura cuarentena por influenza aviar en ocho municipios de Yucatán - puntodereferencia.mx",
+      "source": "Google News - México",
+      "date": "2026-12-24",
+      "country": "México",
+      "lat": 23.6345,
+      "lng": -102.5528,
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ3VBZ0U0SU00VXBTNmJBUGpYTEM0MHo3NmVkYVQ3d0c4NTN0MFJ5cTdpMFZ5cEdvazE3UngxVHhJRlJPOXJZaktBbEJuelFxQlFpRm80akNOYVlyeTkyREpxT2loVmhFNVRTQ0NMWnZ3dXRwY2pPaktNQ2RWdXpGNGJjalA5bHcyQkt6NmlXc0wwSDY3bnM1ZVZic3hadW45Y3V4NEhVelctLThhVndBTVZRTkVUcDg4Y2pJ?oc=5",
+      "level": "ALERTA",
+      "color": "#ea580c"
+    },
+    {
+      "id": "0b27c93e39ecf84f5fbb551dae9da49e",
+      "title": "Levantan cuarentena en ocho municipios de Yucatán tras controlar brote de influenza aviar AH5N1 - El Sol de México",
+      "source": "Google News - México",
+      "date": "2026-12-24",
+      "country": "México",
+      "lat": 23.6345,
+      "lng": -102.5528,
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNUtjM0t3WGFTUUNpVUQxMWxHMDFjcV9MMUVoUjF2VGt2dnpIY2NGazJzNk9fM2t3b1dNYThBSG9ibk9KZGNtQ2EwMVJDOEE5Tl9GS3ZsSzUzdFpaendscGtiQWJiQkx4WjByWE9xaDkwMEw5M080c0NBYXpOdm9Ud0RVMEtwU2k4SmF6MTMyUmVwOUdwSHJWRW1FeEtlUFNmZHh0ZkIwOFF2QXZ2RUg4UDNyV0gzRHcxdkRoSDR4SUQweWlDNlRvWEV0UTQtOWRJcy1FcDJyOA?oc=5",
+      "level": "ALERTA",
+      "color": "#ea580c"
+    },
+    {
+      "id": "f18ee33bc42b373d68bfc0db1f7ce6cb",
+      "title": "Agricultura concluye brote de influenza aviar en Yucatán - Maya Comunicación",
+      "source": "Google News - México",
+      "date": "2026-12-24",
+      "country": "México",
+      "lat": 23.6345,
+      "lng": -102.5528,
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR29XMHJ6Wk53eWY0b3BMTFRFMjdUZ0lDMFZ0Mmc0b084V1RVWnlpZDQwVHFOTEd2TXF5cGxuUS05LVVicTJtR2xYQXVfaG5ic001NHRQYUxkRzNkQUQ4VnMyRGx1VXJrSHVGdHpvWmdBRThEcWpwYkFtS29lNndpSEtrcmlLd1lJWlR2eFlvaDV5cEk?oc=5",
+      "level": "ALERTA",
+      "color": "#ea580c"
     }
   ],
-  "last_updated": "2026-12-24 21:06 UTC"
+  "last_updated": "2026-12-25 05:00 UTC"
 }
