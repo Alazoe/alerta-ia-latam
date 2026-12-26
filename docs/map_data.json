@@ -2927,7 +2927,31 @@
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRGhtWkptX2hBQXp6cTlkVVgtOGQ3cDFWNXk4T0lFWUl2ZzkwSk1OSTktazBRSGpzb0VuY0ZCNl9ZX2dlVUplLUNxcEJPRDF6QWU1R1NrRUtqUmh0VmtBaGNKMlp4WlJJb2JDbnA2Qi11NlMtOTdVeE1kaDhHYTY3Ylk0azFkWFpDSlFQdUc3VWl4Wlh3My1RRVVfY0xWZUE?oc=5",
       "level": "ALERTA",
       "color": "#ea580c"
+    },
+    {
+      "id": "5cec4adde1395fab2951887e2bc89f8b",
+      "title": "Sader levanta cuarentena por influenza aviar AH5N1 en ocho municipios de Yucatán - Debate",
+      "source": "Google News - México",
+      "date": "2026-12-26",
+      "country": "México",
+      "lat": 23.6345,
+      "lng": -102.5528,
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSFRIOVk0elg4dV96d0NIaFFsb3FsWTdkSHNlbElJZ19VVlMwYXcyd2Y1dmhYRzcyTll3Z2Z3UENpb01sODBuOS1wdk9mOXFZN0JuTGEwNnJyR0otd3ZMTFhpNnNDckZmc0hUS2QyRVNtX245eENBdmtLeUJ0TDZ2V3RCOEFCU29kdWV2SnNpcXZ3blpsazUxUm55Z2l3SVhvM3VYUVIxUUxaUTd2Q0NRdXBrR012VEUzQ0RvRDVuZnFHYXBXV2lFektB?oc=5",
+      "level": "ALERTA",
+      "color": "#ea580c"
+    },
+    {
+      "id": "63dad30f4622f8beedfe7a52587c526f",
+      "title": "Levantan cuarentena en ocho municipios de Yucatán por Influenza Aviar - Excélsior",
+      "source": "Google News - México",
+      "date": "2026-12-25",
+      "country": "México",
+      "lat": 23.6345,
+      "lng": -102.5528,
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVUVGWjlvZmstWnFBcW5McHZZRWpod0hSNEt1SlF0OFZHMlh5aW1VTGVXNTU1RXAwS2c2ZDRBNTJmTWRZUVp0QXpiUU5UdTdQbHZ3Q1MwQmVQZWxuRDJLSnpuVk45SWJRRUZ2eS1WSXZJOXFpMFNBS01rYmFJWExXN1AwVGR1QWxneFRjWHA3Q1hfV2tTbHRzdkN3a1dOdFpxYi1iRdIBqgFBVV95cUxNVzVNeDRScE10blZ3VlRZbGVLRTJZLWpDdG1jMExvTlVxSS00aFRfTk1jeVNtY285OXlDQTBHc2tuNHFDRlp4bVdUZmdTZ19ReUlvbDV4Y2E5clJtc25JR2VJdk1yQV9oLVVXUGZvR3Zpemc4X0dtaklkUVAzSW51TGg1RHlES0c1ZDFzVHg0SEREeE1fTE0zQk10MVY2UlQ4bU9RR0J4ekpUQQ?oc=5",
+      "level": "ALERTA",
+      "color": "#ea580c"
     }
   ],
-  "last_updated": "2026-12-26 14:44 UTC"
+  "last_updated": "2026-12-26 19:57 UTC"
 }
