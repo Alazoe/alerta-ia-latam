@@ -2903,7 +2903,31 @@
       "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9hRWEzemFJalFQN0UwZGJabzRuejUwLUZpWDhFdkk3X3ViQ1k1WXpMeEVTZmtmX2M0ck1N?oc=5",
       "level": "ALERTA",
       "color": "#ea580c"
+    },
+    {
+      "id": "232a2fb322078773ecee5d289924df3a",
+      "title": "Argentina define su hoja de ruta 2027 frente a la influenza aviar - Periódico MOTIVAR",
+      "source": "Google News - Argentina",
+      "date": "2026-12-26",
+      "country": "Argentina",
+      "lat": -38.4161,
+      "lng": -63.6167,
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa2h3MHg0Y21FeHFMVndlVWFjcGtDR19PSXp3QUVzQ29IZTNiUWxvcktJSllGaklpTGdVX0NiamtPQ3JZMF9WZFRKU1J2Z3dXTlBmeXpZYkJIem5WeHk0MVNJZ2l0cFRRZmFNMUJpUTdoTGdWSDF4b1h3RnJPS095cnE1Mzh0UllQRkxxb3h3M2pVUlI5eWxNUkh5bjU1dXJxVGF1WnJfc2J5TTRLUGZybdIBtgFBVV95cUxOYVExS1lkX2JqdzEtQmdCdHZ2NGVqcHBUTl84QTh6elFKcDgtR21YdURtVzF5NEFlQ3NwSGlEV0tvRXZfY2g1YTd0NGZ0bmwwZ0pKQllPLWt1RUF3QnNRd1pkOUg5Mnc3ZWJJOVZLY25BUWpfNkJCbVRieHp5eHVqRUU2TXNqNU12ZUZUQlJwQWRhdGZvc01IMlRDeG5SLWI2aXNRNnFyNUJmVVpmcGdPVjE4M3ExQQ?oc=5",
+      "level": "VIGILANCIA",
+      "color": "#ca8a04"
+    },
+    {
+      "id": "9114ac083e2fb197ce9299063ca84b8f",
+      "title": "Levantan cuarentena en ocho municipios de Yucatán por Influenza Aviar - Segundo a Segundo",
+      "source": "Google News - México",
+      "date": "2026-12-26",
+      "country": "México",
+      "lat": 23.6345,
+      "lng": -102.5528,
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRGhtWkptX2hBQXp6cTlkVVgtOGQ3cDFWNXk4T0lFWUl2ZzkwSk1OSTktazBRSGpzb0VuY0ZCNl9ZX2dlVUplLUNxcEJPRDF6QWU1R1NrRUtqUmh0VmtBaGNKMlp4WlJJb2JDbnA2Qi11NlMtOTdVeE1kaDhHYTY3Ylk0azFkWFpDSlFQdUc3VWl4Wlh3My1RRVVfY0xWZUE?oc=5",
+      "level": "ALERTA",
+      "color": "#ea580c"
     }
   ],
-  "last_updated": "2026-12-26 04:58 UTC"
+  "last_updated": "2026-12-26 14:44 UTC"
 }
