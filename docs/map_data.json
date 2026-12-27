@@ -601,18 +601,6 @@
       "color": "#ca8a04"
     },
     {
-      "id": "9f0f078318d8ab49c9dda47a4ef0de6d",
-      "title": "Alerta en EU por el primer brote de gripe aviar H5N1 en granjas de visones en Utah - MVS Noticias",
-      "source": "Google News - México",
-      "date": "2026-09-28",
-      "country": "México",
-      "lat": 23.6345,
-      "lng": -102.5528,
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZFFvRThjOERPckxKWGhGRFhSS3o3MFQyLVctUzJiaF8weHJuYS1QTThyNlRfMXItTDhwS2Q1YUpEZ0VDV3FwVUhXcGw2ZG4wTEJuQjhtOXVvckJzOTlTejR6d3NsdG40ZW1oX1BucnBkd2JwZlZPUmpVWGZJRVJpRW1Sd1VWMDludDZJc3RFOEI0LUFWMVN6T1hhZDdWRXlZQUxWd1phTnBub041WE5QNnBYMlZZSkU0QmhMbnVCOVVIVDFoSUVhVndhbXR2dHc?oc=5",
-      "level": "ALERTA",
-      "color": "#ea580c"
-    },
-    {
       "id": "6804c498ba5d3a630f19f5634f0c0f70",
       "title": "SAG eleva alerta por influenza aviar en Perú - Canal VTV Los Andes",
       "source": "Google News - Perú",
@@ -2951,7 +2939,31 @@
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVUVGWjlvZmstWnFBcW5McHZZRWpod0hSNEt1SlF0OFZHMlh5aW1VTGVXNTU1RXAwS2c2ZDRBNTJmTWRZUVp0QXpiUU5UdTdQbHZ3Q1MwQmVQZWxuRDJLSnpuVk45SWJRRUZ2eS1WSXZJOXFpMFNBS01rYmFJWExXN1AwVGR1QWxneFRjWHA3Q1hfV2tTbHRzdkN3a1dOdFpxYi1iRdIBqgFBVV95cUxNVzVNeDRScE10blZ3VlRZbGVLRTJZLWpDdG1jMExvTlVxSS00aFRfTk1jeVNtY285OXlDQTBHc2tuNHFDRlp4bVdUZmdTZ19ReUlvbDV4Y2E5clJtc25JR2VJdk1yQV9oLVVXUGZvR3Zpemc4X0dtaklkUVAzSW51TGg1RHlES0c1ZDFzVHg0SEREeE1fTE0zQk10MVY2UlQ4bU9RR0J4ekpUQQ?oc=5",
       "level": "ALERTA",
       "color": "#ea580c"
+    },
+    {
+      "id": "0aa86b7a5f688e15a851470b05444b4d",
+      "title": "Sader levanta medidas sanitarias por influenza aviar en Yucatán - eltiempomx.com",
+      "source": "Google News - México",
+      "date": "2026-12-27",
+      "country": "México",
+      "lat": 23.6345,
+      "lng": -102.5528,
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOVhmckt2SmdGNzV1R25YMU5zdlJKSkE3NlRUNkxYLS1MS2tYN1Jkdzl1SVI1VGwxWDdVa00yRkk4V1F1V0s3YUUxMDc1QmdteFB3cFFZOWVXeTVheXBLNzFBUG55YjE1XzB6bW9TSXJ6azhjVHN4dVR4Rk1sc3ZnV3JidEhWMEN4Rk95VS1WdlFKc0VoZk9sMGIwTVRlS2NtTmJfekRwONIBmwFBVV95cUxPYVVqNEp4NTZKby1KV2ZhU1pMU3lQbE9rck1wS0F1S2R5eDVXTUdrdXl3ckJtZDZSTjJhc0ZyRms1cm51OVRrVGV3Sk5oajk1VWhEUzQ0a2dTLUVtM3lIbWNjZUJKVkUzWExOTHBMUGFrVDByaDNBRXVWMUZrbkJIZEljUnBvVTFNTk9zbjlMWThEeWNtMkdQemxpUQ?oc=5",
+      "level": "ALERTA",
+      "color": "#ea580c"
+    },
+    {
+      "id": "995893588f4a95a69e8d92fd8f506ee8",
+      "title": "Yucatán pone fin a cuarentena por influenza aviar tras 42 días de restricciones sanitarias - Línea Directa Portal",
+      "source": "Google News - México",
+      "date": "2026-12-27",
+      "country": "México",
+      "lat": 23.6345,
+      "lng": -102.5528,
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNR01YbWZOUFFVMGNyN0pWVTgxNEk2bEtLLXJkSVJqS2xnUTZIU3Z1SHFqcGVWcUlGSHJiRk5ZUUJNQTB5bW1BRThhOTVKQkFEdFBFVkp4UUhqNE9QOERXWHZxRDlYanBuRWp1dzZfYktnOW5YUzJaeEpmUDZna1p5WnFuaDBPdFhqUHZrNmJ3TDhiN2NGZVd4LUVnelNxaWJjdmdOcC1MM3pnclRUcXZTeUN2Q09uWGpGT1A1bWUwdG9DTTdybVI5ZlY2RVo2Vy1fR2VONEY2Z1NzLTJ5cHRzZ3hn?oc=5",
+      "level": "ALERTA",
+      "color": "#ea580c"
     }
   ],
-  "last_updated": "2026-12-26 23:31 UTC"
+  "last_updated": "2026-12-27 04:48 UTC"
 }
