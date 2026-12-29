@@ -2867,7 +2867,31 @@
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMG9RYi1WWk9UZERraWJyeGJyWTJ5a2VxWktnY20yZjhLay1vTVJHRDZicmp5eEhPNkN4V1AyMUxDMzdSVjZBRkxLMnBGSndDVllXT0N3YjItN2x5VG9sQzhNSjBYYWhzUFQ0RjBtYnkyOWJDQU1GXzVNZHFUaUNmY1R1ekNVSTVDZXRTNVNJMVpONG9la0xtSDFxONIBmwFBVV95cUxQQXJ0ZDlPVjNjR3g5Q1NVbWcyMXJDd1pjSnNBemRTaUp4RlZFNmZtNnNLcDgzb0Njc2RfZWJSd05mWnNSd3laUC13cU1vUFp0eGtZMElsV1FUbGkzYkxod1hVNll4Mkw0dWdKRUR5YW45NFIwY05Ea3lKeGVVMzA0eEZJUW1HNV9yWnpQRjZVdVhJei0yOUpiY0tBOA?oc=5",
       "level": "VIGILANCIA",
       "color": "#ca8a04"
+    },
+    {
+      "id": "ff08009420b7ca1493d0ae1c232717a8",
+      "title": "Vacunación estratégica contra influenza aviar AH5N1 en 8 municipios de Yucatán - Gob MX",
+      "source": "Google News - México",
+      "date": "2026-11-26",
+      "country": "México",
+      "lat": 23.6345,
+      "lng": -102.5528,
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeFhDZFhvOC1GSGZCc21pUHZrWC01RUp3aEtmR1FKeTVNM21hU2ZrWUNqVlRUSFczaXVFZkhEemkxdzRyYU85VVlZenMtYzFZN3NtOVBWalFuczFlajBDTlVMSzdfT2RUYlgxNmRyUExDT1VPbUVFZVV3Q29NNUEtY3lSQWVDVWJmdEQwMThXaUI3WV9abXJKMXlNUVVFenJLOURLM3VQS3FJSDAxRldIMTh1SFBaOXM?oc=5",
+      "level": "ALERTA",
+      "color": "#ea580c"
+    },
+    {
+      "id": "c32148c9a0a2bd88ddb8d16d6bd27e09",
+      "title": "Zoológico de León cierra por tercer brote de influenza aviar - Milenio",
+      "source": "Google News - Cuba",
+      "date": "2026-11-25",
+      "country": "Cuba",
+      "lat": 21.5218,
+      "lng": -77.7812,
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQkhHVE44Rzd0NmZyR0p2aHZlY29SdFVIYjRPb2I0VFd3ZGF1dWcya19NWF83UXBZRG5XRnRnRWNySlVjcDY2QnpoRGtEZm9WX2N3dTBmOWdaTUdkN0pLZnQwcFVUWFZtWUo3UnpmemQ3dnFJdU91U3JTNHpwVGRDWUpvZTRYRmdfVS1ybmxFTHpBSV8zQ0g1cGJSX2RaMi1mYWJv0gGjAUFVX3lxTFBXb25VYnpDNlpSS21BMUtMTUNuLTY5R2NCU2pIeEY4UV83czQ5cjRWQzNqRlRIamFBeEx1TFFrT2huekhkTUQ1cDVkVVZ1YWZTT3ZCVlBNd3hXT0p5M29SUnBpR1ljSWdMYUVMTEtydmRMVXdvbkdBM18tUG1aSC1KUjZPTXF3dFlMSGM2ZGdBWVlZVDYtRHpiWjBTbkt2OUFuOGs?oc=5",
+      "level": "ALERTA",
+      "color": "#ea580c"
     }
   ],
-  "last_updated": "2026-12-29 12:04 UTC"
+  "last_updated": "2026-12-29 22:02 UTC"
 }
