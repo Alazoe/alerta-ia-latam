@@ -2807,7 +2807,19 @@
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObGRGajNSZnF3RlpxTUdkaS1FaGdhZmJ6Q1cyY2dGZDUxZUhhanJPeDcxZzl3WGlBdjlFVVZUVFp4cnkzOERwZC1Pd2tCQkE0X040UWNpTmxJZjBOUnhzSXlHZGJmT1Ntc3l3V1kzdzE1V2tBWE5xLUhrSUU3TGwxbnI4MEp4UFpMUWVLU0dBdDd3UnpJS0N4R1NIcVBHWHE0akNDd3JaTS1HUHB4Yzg5YXAtdHlOS18xUXRTenlfcmU?oc=5",
       "level": "ALERTA",
       "color": "#ea580c"
+    },
+    {
+      "id": "224d2ae4d00e6ef9aa0ee14db24baadb",
+      "title": "Buenos Aires: se confirmó un caso de influenza aviar en aves de traspatio en Esteban Echeverría - Clarin.com",
+      "source": "Google News - Argentina",
+      "date": "2026-12-01",
+      "country": "Argentina",
+      "lat": -38.4161,
+      "lng": -63.6167,
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX1RrbGY4OE1TYm9aSFVLS0RCakpPR0ZMaXhuY19HMFliYnlRelh1Nm81U0pmYjdfajR0bUlUY3RhTzRrZmhWMlZmYXNsdDdfYU5MUmM3cEFpQTh5aFdoR0JNcjlyeXpYQnJGNDRIT0hBczlhRE01bVd4SkF5ZEM3S2MwYXBtalEtWmNNVEFaQS0wZllYYmJSX09tRTdaekE2X3BONktkWlI2VTFhNmpZZEIxemc1b0REd084X3dsYUU?oc=5",
+      "level": "VIGILANCIA",
+      "color": "#ca8a04"
     }
   ],
-  "last_updated": "2027-01-01 21:59 UTC"
+  "last_updated": "2027-01-02 05:16 UTC"
 }
